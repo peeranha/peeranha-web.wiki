@@ -5,7 +5,9 @@ By clicking on the drop-down arrow User available options should be displayed: P
 ### Profile
 To navigate to the User Profile page, you need to select a Profile option from the Profile Info drop-down list.
 On the Profile page User's main info is displayed: Display Name, Profile image, Reputation rate, number of Questions/Answers, Risen number, EOS account number and joined Date. User can upload or remove previously apploaded profile image. Also, User can add/edit additional information: Location, Company, Position and About me info.
+
 If User doesn't have previously added Communities, Top Communities to join will be displayed. Every Community is displayed as a plate with Community Name, Logo, number of Users and Question. User is able to join the Community by clicking on Subscribe button on the Community Plate. Also, User is able to review all Communities by clicking All Communities link at the end of the Top Communities list. **_Can we navigate to community by clicking on the plate?_**
+
 
 If User previously joined some Communities, number of User's Communities should be displayed near the Communities title. 
 Communities are displayed as a plates with Community Name and Logo. To join more Communities User need to click Subscribe more link at the end of Communities list. **_Can we navigate to community by clicking on the plate?_**
