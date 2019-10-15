@@ -12,7 +12,13 @@ If User previously joined some Communities, number of User's Communities should 
 Communities are displayed as a plate with Community Name and Logo. To join more Communities User needs to click Subscribe more link at the end of the Communities list. **_Can we navigate to community by clicking on the plate?_**
 
 Under the Community section, last User's Activity must be displayed. 
-![Question.png](C:\Users\yulia.chornopyska\Desktop\Question.png)
+Question mark near the activity means User asked a question.
+Comment icon with "A" inside means User answered question.
+Comment icon with a checkmark inside means **....... **
+Near every activity number of **.....** is displayed. If number is green it is mean **....**
+The activity time must be displayed on the right side of the section. 
+User must be able to apply filter to the activities list by Newest, **.....**
+Under the list of recent activity, there are two links questions and answers to review all questions/answers.
 
 ### Questions
 
