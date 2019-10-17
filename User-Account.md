@@ -25,6 +25,7 @@ Number of asked questions must be displayed near the title. Questions are displa
 Under the question title, date when question was asked and community must be displayed.
 On the left side near the question title, number of votes is displayed. If the correct answer was selected green checkmark must be displayed under the number of votes.
 On the right side near the Question number on answers is displayed. Also, last answer date and **User who answered the question** must be displayed.
+By clicking on the Question title User will be redirected to the question page.
 
 ### Answers
 
