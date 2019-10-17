@@ -1,26 +1,30 @@
 The User's Profile info is displayed on the top right corner of the page on the application header. 
-User's photo/General User icon, **_Username_** and Reputation should be displayed on the header
-By clicking on the drop-down arrow User available options should be displayed: Profile, Questions, Answers, Settings, Notifications and Log out. 
+User's photo/general avatar, Display Name and Reputation should be displayed on the header.
+After clicking on the drop-down arrow, next options should be displayed: Profile, Questions, Answers, Settings and Log out. In case if User is registered using Scatter Settings will not be displayed.
 
 ### Profile
 To navigate to the User Profile page, you need to select a Profile option from the Profile Info drop-down list.
-On the Profile page User's main info is displayed: Display Name, Profile image, Reputation rate, number of Questions/Answers, Risen number, EOS account number and joined Date. User can upload or remove a previously uploaded profile image. Also, User can add/edit additional information: Location, Company, Position and About me info.
+On the Profile page User's main info is displayed: Display Name, Profile image, Reputation rate, number of Questions/Answers, EOS account number and joined Date. User can upload new or remove a previously uploaded profile image (file should not exceed 2MB). Also, User can add/edit additional information: Location, Company, Position and About me info.
 
-If User doesn't have previously added Communities, Top Communities to join will be displayed. Every Community is displayed as a plate with Community Name, Logo, number of Users and Question. User is able to join the Community by clicking on the Subscribe button on the Community Plate. Also, User is able to review all Communities by clicking All Communities link at the end of the Top Communities list. **_Can we navigate to the community by clicking on the plate?_**
+If User doesn't have previously added Communities, Top Communities to join will be displayed. Every Community is displayed as a plate with Community Name, Logo, number of Users and Question. Communities are sorted by number of questions. User is able to join the Community by clicking on the Follow button on the Community plate. Also, User is able to review all Communities by clicking All Communities link at the end of the Top Communities list. By clicking on the community plate User will be redirected to the Community page.
 
 If User previously joined some Communities, number of User's Communities should be displayed near the Communities title. 
-Communities are displayed as a plate with Community Name and Logo. To join more Communities User needs to click Subscribe more link at the end of the Communities list. **_Can we navigate to community by clicking on the plate?_**
+Communities are displayed as a plate with Community Name and Logo. To join more Communities User needs to click Subscribe to more link at the end of the Communities list. By clicking on the community plate, User will be redirected to the Community page.
 
-Under the Community section, last User's Activity must be displayed. 
-Question mark near the activity means User asked a question.
-Comment icon with "A" inside means User answered question.
-Comment icon with a checkmark inside means **....... **
-Near every activity number of **.....** is displayed. If number is green it is mean **....**
+Under the Community section, recent User's Activity must be displayed. 
+Question mark near the activity means that User asked a question.
+Comment icon with "A" inside means that User answered the question.
+Comment icon with a checkmark inside means that User's answer to this question was selected as the best answer.
+Near every activity number of votes is displayed.
 The activity time must be displayed on the right side of the section. 
-User must be able to apply filter to the activities list by Newest, **.....**
-Under the list of recent activity, there are two links questions and answers to review all questions/answers.
+By clicking on any activity, User will be redirected to the question or answer.
+Under the list of recent activity, there are two links - questions and answers to review all questions/answers.
 
 ### Questions
+Number of asked questions must be displayed near the title. Questions are displayed as a list in  .... order.
+Under the question title, date when question was asked and community must be displayed.
+On the left side near the question title, number of votes is displayed. If the correct answer was selected green checkmark must be displayed under the number of votes.
+On the right side near the Question number on answers is displayed. Also, last answer date and **User who answered the question** must be displayed.
 
 ### Answers
 
