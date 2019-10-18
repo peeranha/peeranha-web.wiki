@@ -36,3 +36,7 @@ On the left side near the question title, for what answer was given, number of v
 
 _Note: The Settings tab will not be available for the User's who using Scatter._
 On Settings page, User can check authorization data. Email address must be displayed. Password, Active Key and Owner Key are hidden. 
+User is able to change Email. After clicking Change email link, 'Change my Email' pop-up is displayed. To change the Email, User need to Enter code from old email, Password, and New email and click Continue button. After successful message is displayed, User will use new Email.
+To change Password, User need to click Change password link and Enter code from email. After clicking Continue button User must be redirected to the Change my password pop-up. After entering Old password, New password and Confirm new password and after successfully submitting the form, password will be changed. 
+Tooltips must be shown near the Active and Owner Keys. 
+To show Active key, User need to click Show link and enter password. After submitting the form, Active key will be displayed.  To show Owner key, User need to click Show link and enter code from email and password. After submitting the form, Owner key will be displayed. By clicking Hide link, Active\Owner key will be hidden. Also, if User navigated to another page, keys will be hidden after returning to the Settings page.
