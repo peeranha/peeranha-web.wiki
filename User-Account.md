@@ -32,9 +32,6 @@ Number of answers must be displayed near the page title. Answers are displayed a
 Under the question title, for what answer was given, date when the answer was given and community must be displayed.
 On the left side near the question title, for what answer was given, number of votes must be displayed. If the correct answer was selected green checkmark must be displayed under the number of votes. If User's gave the best answer the crown icon must be displayed.
 
-
-
-
 ### Settings
 
 ### Notifications
