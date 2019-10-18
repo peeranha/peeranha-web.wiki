@@ -21,13 +21,19 @@ By clicking on any activity, User will be redirected to the question or answer.
 Under the list of recent activity, there are two links - questions and answers to review all questions/answers.
 
 ### Questions
-Number of asked questions must be displayed near the title. Questions are displayed as a list, ordered by newest date.
+Number of asked questions must be displayed near the page title. Questions are displayed as a list, ordered by newest date.
 Under the question title, date when question was asked and community must be displayed.
-On the left side near the question title, number of votes is displayed. If the correct answer was selected green checkmark must be displayed under the number of votes.
+On the left side near the question title, number of votes must be displayed. If the correct answer was selected green checkmark must be displayed under the number of votes.
 On the right side near the Question number on answers is displayed. Also, last answer date and User who answered the question must be displayed.
 By clicking on the Question title User will be redirected to the question page.
 
 ### Answers
+Number of answers must be displayed near the page title. Answers are displayed as a list, ordered by newest date.
+Under the question title, for what answer was given, date when the answer was given and community must be displayed.
+On the left side near the question title, for what answer was given, number of votes must be displayed. If the correct answer was selected green checkmark must be displayed under the number of votes. If User's gave the best answer the crown icon must be displayed.
+
+
+
 
 ### Settings
 
