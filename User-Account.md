@@ -34,4 +34,5 @@ On the left side near the question title, for what answer was given, number of v
 
 ### Settings
 
-### Notifications
+_Note: The Settings tab will not be available for the User's who using Scatter._
+On Settings page, User can check authorization data. Email address must be displayed. Password, Active Key and Owner Key are hidden. 
