@@ -7,7 +7,7 @@ For the Sign Up User has two options:
 - Create an account using Scatter
 
 ### Sign Up with Email
-To Sign up with Email, User enters an email address on the Registration page. To validate entered email, the verification code is sent to the User's email address. User submits a form with the code on the application side. ////////
+To Sign up with Email, User enters an email address on the Registration page. To validate entered email, the verification code is sent to the User's email address. User submits a form with the code on the application side. After that User can continue registration with own EOS account (I have EOS account), or I don't have EOS account (for this case EOS account will be created for the User)
 
 ### I have EOS account 
 User, who has EOS account provides EOS name, EOS Active Private Key and optional EOS Owner Private Key for the registration. If User doesn't want to save EOS Owner Private Key, 'Store this key' checkbox must be unchecked.
