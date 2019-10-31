@@ -31,5 +31,5 @@ To log in to the system, User clicks the 'Sign In' button on the header. On the 
 To log in with email, User enters a valid email, that was used during the registration, and valid Password. User is able to check 'Stay signed in' option. After clicking Continue button, User is successfully logged in and redirected to the All Question page. User's info is displayed on the header instead of Log In and Sign Up buttons.
 
 #### Sign In with Scatter
-
+To log in with Scatter, User clicks Scatter button on the Log In form and confirm login with selected EOS account on the Scatter window. After that, User is logged to the system and redirected to the All questions page.  User's info is displayed on the header instead of Log In and Sign Up buttons.
 ### Reset Password
