@@ -34,4 +34,4 @@ To log in with email, User enters a valid email, that was used during the regist
 To log in with Scatter, User clicks Scatter button on the Log In form and confirm login with selected EOS account on the Scatter window. After that, User is logged to the system and redirected to the All questions page.  User's info is displayed on the header instead of Log In and Sign Up buttons.
 
 ### Forgot Password
-![](C:\Users\Yulia\Desktop\2019-11-01_1426.png)
+To reset password, User clicks 'I forgot my password' on Log in screen after entering email. On 'I forgot my password' modal window User enters email and submits form to get Verification code. After confirming Verification code, User enters Master key, Password and Confirm password and submits the form. Password is changed and User can Log in to the system with new password.
