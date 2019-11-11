@@ -16,15 +16,27 @@ Useful tips and FAQs are displayed on the right side of the Ask question page (5
 
 ### List of Questions
 
-To navigate to All Question page, click 'All question' option on the left side menu. All Questions in the list are displayed in chronological order from the newest. By clicking Question's title, question page opens. For every Question, User's Display name, reputation (who asked the question) and asked date are displayed under the question title. By clicking on Display name, User's profile page opens. Also, related tags and Community are displayed. By clicking on Community name, all questions related to the Community are displayed.
+To navigate to All Question page, click 'All question' option on the left side menu. All Questions in the list are displayed in chronological order from the newest. By clicking Question's title, question page opens. For every Question, User's Display name, reputation (who asked the question) and asked date are displayed under the question title. By clicking on the Display name, User's profile page opens. Also, related tags and Community are displayed. By clicking on Community name, all questions related to the Community are displayed.
 
 To filter questions by Community, click on All questions and select Community from the list. As a result, questions on the list are related to the selected Community. On All questions drop-down, click 'Manage my communities' link to navigate to the Communities page.
 
-On the left side of every Question Number of answers are displayed next to the message icon. If the best answer was selected for the Question, green checkmark is displayed inside the message icon.
-Under the number of answers, the number of votes is displayed. Thumb up icon is displayed for positive votes, thumb down icon is displayed for negative votes.
+On the left side of every Question Number of answers are displayed next to the message icon. If the best answer was selected for the Question, a green checkmark is displayed inside the message icon.
+Under the number of answers, the number of votes is displayed. Thumb up icon is displayed for positive votes, the thumb down icon is displayed for negative votes.
 
 ### One Question
 On Question page, User's Display name, reputation (who asked the question) and asked date are displayed above the question title. By clicking on Display name, User's profile page opens. Also, related tags and Community are displayed. By clicking on Community name, all questions related to the Community are displayed.
 
+On the left side, above the Question title number of votes are displayed. By clicking UpVote button number of votes increased by 1, and thump up highlighted green color. For UpVoting the Question 1 point of Energy is charged. 
+By clicking DownVote button number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Question 5 points of Energy is charged.  User is not able to vote for own Questions.
+
+By clicking Block button on the right side of the Question, User is voting for removing the question. To perform this action User must have Rating 100 and more. After UserBlock the question, 3 points of energy is charged.
+If User UpVote/DownVote Question, it is not possible to Block Question and vice versa. 
+
 For own created Question, Edit and Delete options are displayed. 
-By clicking on Edit button, Edit question page opens
+By clicking on Edit button, Edit question page opens. User is able to change Community, Title, Body, add/remove tags. For Editing Question 2 points of Energy is charged.
+By clicking Delete button, Confirmation pop-up is displayed, and User is able to confirm/decline removing Question. User is able to delete Question, which doesn't have answers yet. For Deleting Question 2 points of Energy is charged.  For Deleting own Question, User is charged 10 points from RATING.
+If User's Question was UpVoted by another User, 5 points of RATING is adding, but if  User's Question was DownVoted by another User, User is charging 2 points from RATING.
+
+The Question is removing from the Forum, if 
+
+User is able to add Comment to the Question. For adding Comment 4 points of Energy are charged. User can Edit own added Comment. 1 point of Energy is charged for editing Comment 
