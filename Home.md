@@ -7,4 +7,4 @@ On the application we have several levels of Users depends on reputation:
 * Hero (5000 ... 9999) - _impact - 5 points_
 * Superhero (10000+) - _impact - 6 points_
 
-Impact defines, how many points will be added for voting (Voting for adding/removing Community, adding/removing tags, removing Questions, Answers, Comments (Block option))
+Impact defines, how many points will be added for voting based on User status (Voting for adding/removing Community, adding/removing tags, removing Questions, Answers, Comments (Block option))
