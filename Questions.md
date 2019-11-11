@@ -45,7 +45,9 @@ To post Answer User must have at least 10 points of reputation.
 The number of Answers is displayed near the Answers title. All Answers are displayed in chronological order. User's Display name, image, reputation of User who added an answer and date answering are displayed above the answer body. 
 
 On the left side number of votes is displayed for the Answer.  By clicking UpVote button number of votes increased by 1, and thump up highlighted green color. For UpVoting the Answer 1 point of Energy is charged. 
-By clicking DownVote button number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Answer User must have at least 100 points of Reputation. For DownVoting the Answer 3 points of Energy is charged.  User is not able to vote for own Answer. 1 point of RATING is charged after User DownVote Answer. In case, if User Blocked answer earlier, UpVote/DownVote options are not available
+By clicking DownVote button number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Answer User must have at least 100 points of Reputation. For DownVoting the Answer 3 points of Energy is charged.  User is not able to vote for own Answer. 1 point of RATING is charged after User DownVote Answer. In case, if User Blocked answer earlier, UpVote/DownVote options are not available.
+
+If User's Answer was selected as the Best answer, 15 points of Rating is added and the label Best Answer is displayed.
 
 By clicking Block button, User is voting for removing this answer. To perform this action User must have Rating 100 and more. 2 points of energy are charged if User Blocks the Answer. The Answer is removing from the Forum if it got 125 Block votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki))
 
@@ -53,6 +55,9 @@ For User's own Answer, Edit and Delete options are displayed.
 By clicking on Edit button, Edit answer page opens. User is able to change the answer body. For Editing Answer, 2 points of Energy are charged.
 By clicking Delete button, Confirmation pop-up is displayed, and User is able to confirm/decline removing Answer. For Deleting Answer 2 points of Energy are charged.  For Deleting own Answer, User is charged 10 points from RATING.
 If User's Answer was UpVoted by another User, 10 points of RATING is adding, but if  User's Answer was DownVoted by another User, User is charging 2 points from RATING.
+
+For own Question User can mark Answer as 'The best Answer'. For these 2 points of RATING will be added to the User Reputation. For all Users 'The best' label is displayed for a correct answer. In case, if User's Answer was selected as the best, 15 points are adding to the RATING.
+Also, the best answer can be selected by the Community, based on votes (top answer among the answers with 10+ votes). 'Community choice' label is displayed at the top right corner of the answer for the best answer based on Community choice.
 
 ### Comments
 To post Comment User must have at least 35 points of reputation.
