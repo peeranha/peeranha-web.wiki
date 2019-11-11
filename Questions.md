@@ -47,8 +47,6 @@ The number of Answers is displayed near the Answers title. All Answers are displ
 On the left side number of votes is displayed for the Answer.  By clicking UpVote button number of votes increased by 1, and thump up highlighted green color. For UpVoting the Answer 1 point of Energy is charged. 
 By clicking DownVote button number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Answer User must have at least 100 points of Reputation. For DownVoting the Answer 3 points of Energy is charged.  User is not able to vote for own Answer. 1 point of RATING is charged after User DownVote Answer. In case, if User Blocked answer earlier, UpVote/DownVote options are not available.
 
-If User's Answer was selected as the Best answer, 15 points of Rating is added and the label Best Answer is displayed.
-
 By clicking Block button, User is voting for removing this answer. To perform this action User must have Rating 100 and more. 2 points of energy are charged if User Blocks the Answer. The Answer is removing from the Forum if it got 125 Block votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki))
 
 For User's own Answer, Edit and Delete options are displayed. 
