@@ -37,6 +37,6 @@ By clicking on Edit button, Edit question page opens. User is able to change Com
 By clicking Delete button, Confirmation pop-up is displayed, and User is able to confirm/decline removing Question. User is able to delete Question, which doesn't have answers yet. For Deleting Question 2 points of Energy is charged.  For Deleting own Question, User is charged 10 points from RATING.
 If User's Question was UpVoted by another User, 5 points of RATING is adding, but if  User's Question was DownVoted by another User, User is charging 2 points from RATING.
 
-The Question is removing from the Forum, if 
+The Question is removing from the Forum if it got 150 Block votes (impact depends on User status. See Home page)
 
 User is able to add Comment to the Question. For adding Comment 4 points of Energy are charged. User can Edit own added Comment. 1 point of Energy is charged for editing Comment 
