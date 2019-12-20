@@ -1,5 +1,12 @@
-![peeranha](https://user-images.githubusercontent.com/56398557/68480473-9425fe80-023d-11ea-806c-ee024f1b29ee.png)
 ### Communities
+
+Communities are an area on the website dedicated to question and answers for a specific topic.
+On the **Community** page list of communities is displayed. 
+
+
+
+
+### Create Community
 
 
 ### Voting
