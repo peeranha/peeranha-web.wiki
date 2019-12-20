@@ -1,12 +1,18 @@
 ### Communities
-
 Communities are an area on the website dedicated to question and answers for a specific topic.
 On the **Community** page list of Communities is displayed with a short description for every Community. Main info is displayed for Communities: number of subscribed Users, number of Question/Answers/Tags, community age. 
-On the Communities page, User is able to Subscribe to the Community, by clicking Subscribe button on the right side near the interested Community.
-
-
+On the Communities page, User is able to Subscribe to the Community, by clicking Subscribe button on the right side near the interested Community. Dark blue checkmark is displayed on the right side near the Community, if User is Subscribed to the Community. All Questions from the subscribed Community are displayed on My Feed page for the User. 
+If User subscribed to the Community, it is possible to Unsubscribe from the Community, by clicking dark blue checkmark button. After that Questions from the Community are not displayed on My Feed page.
+On the Community page, the User is able to sort Communities in the list by Questions, Answers, Tags, Oldest/Newest communities and Subscribed User. Also, User can apply filter by language or sees all Communities in the list.
 
 ### Create Community
-
+To create Community User need to have at least 2500 points of reputation. By clicking 'Suggest community' button on the top right corner of the Communities page/Voting page or 'Suggest community' button at the bottom of the Communities page/Voting page. 
+For new Community, User needs to specify Title, Short description, that will be displayed on the Communities page, 'Why we need it?', add community image and 2-25 tags.
 
 ### Voting
+Communities are created by community voting.
+On Communities -> Voting page, list of Communities for voting is displayed. Also, three last Communities for voting are displayed on the right side of the Communities page. 
+By clicking Upvote button, User is voting for Community creation. By clicking Downvote, User is voting for Community deletion. After User made a choice, number of votes for creation/deletion is displaying.  It is possible to change the vote, but User is not able to vote for their own created Community. 
+If Community was created, User gets 200 points of rating, but if Community was removed, User charges -150 points of rating.
+
+On the right side of the Voting page, Top сommunities are displayed, and User is able to Subscribe/Unsubscribe for it. 
