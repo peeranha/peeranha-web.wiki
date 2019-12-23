@@ -1,18 +1,18 @@
 ### Ask Question
 
-To ask a question click 'Add question' button on the header(1).
-To create a new question User must have at least 10 points of Energy (2).
+To ask a question click 'Add question' button on the header.
+To create a new question User must have at least 10 points of Energy.
 On Ask question page specify next info:
 1. Select Community from the drop-down list - Question will be posted in selected Community
 2. Title [15-100 characters]- short summary of the question
 3. Body [25-30000 characters] - detailed description of the question
 4. Tags (at least one tag must be added) 
 
-After all needed info is added, click 'Post question' button at the bottom of the page (3). 
+After all needed info is added, click 'Post question' button at the bottom of the page. 
 Question is created, 10 points of energy are charged and Question page is opened.
 On Ask Question page, on Community drop-down, click 'Manage my communities' link to navigate to the Communities page.
-To suggest a new tag, click the 'Suggest tag' option at the bottom of the Ask Question page (4).
-Useful tips and FAQs are displayed on the right side of the Ask question page (5).
+To suggest a new tag, click the 'Suggest tag' option at the bottom of the Ask Question page.
+Useful tips and FAQs are displayed on the right side of the Ask question page.
 
 ### List of Questions
 
