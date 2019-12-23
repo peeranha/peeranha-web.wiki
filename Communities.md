@@ -13,6 +13,7 @@ For new Community, User needs to specify
 * 'Why we need it?'[20-1000 characters]- more detailed description of Community
 * Community image 
 * 2-25 tags 
+
 After all needed info is added, click 'Suggest community' button at the bottom of the page. Comunity is created and displayed on the Voting page. 125 points of energy are charged.
 Useful tips and FAQs are displayed on the right side of the New Community page.
 
@@ -20,6 +21,7 @@ Useful tips and FAQs are displayed on the right side of the New Community page.
 Communities are created by community voting.
 On Communities -> Voting page, list of Communities for voting is displayed. Also, three last Communities for voting are displayed on the right side of the Communities page. 
 By clicking Upvote button, User is voting for Community creation. By clicking Downvote, User is voting for Community deletion. After User made a choice, number of votes for creation/deletion is displaying.  It is possible to change the vote, but User is not able to vote for their own created Community. 
+For vote 1 point of energy is charged.
 If Community was created, User gets 200 points of rating, but if Community was removed, User charges -150 points of rating.
 
 On the right side of the Voting page, Top сommunities are displayed, and User is able to Subscribe/Unsubscribe for it. 
