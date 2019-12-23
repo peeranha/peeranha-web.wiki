@@ -1,9 +1,14 @@
 ### Communities
 Communities are an area on the website dedicated to question and answers for a specific topic.
+To navigate to Communities page, click 'Communities' option on the left side menu. 
 On the **Community** page list of Communities is displayed with a short description for every Community. Main info is displayed for Communities: number of subscribed Users, number of Question/Answers/Tags, community age. 
+
+By clicking Questions link on the community desctiption, User is redirecting to the page with all questions related to this Community.
+By clicking Tags link on the community desctiption, User is redirecting to the page with all tags related to this Community.
+
 On the Communities page, User is able to Subscribe to the Community, by clicking Subscribe button on the right side near the interested Community. Dark blue checkmark is displayed on the right side near the Community, if User is Subscribed to the Community. All Questions from the subscribed Community are displayed on My Feed page for the User. 
 If User subscribed to the Community, it is possible to Unsubscribe from the Community, by clicking dark blue checkmark button. After that Questions from the Community are not displayed on My Feed page.
-On the Community page, the User is able to sort Communities in the list by Questions, Answers, Tags, Oldest/Newest communities and Subscribed User. Also, User can apply filter by language or sees all Communities in the list.
+On the Community page, the User is able to sort Communities in the list by Questions, Answers, Tags, Oldest/Newest communities and Subscribed Users. Also, User can apply filter by language or sees all Communities in the list.
 
 ### Create Community
 To create Community User need to have at least 2500 points of reputation. By clicking 'Suggest community' button on the top right corner of the Communities page/Voting page or 'Suggest community' button at the bottom of the Communities page/Voting page. To create a new Community User must have at least 125 points of Energy.
