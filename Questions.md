@@ -29,15 +29,15 @@ On Question page, User's Display name, reputation (who asked the question) and a
 On the left side, above the Question title number of votes are displayed. By clicking UpVote button number of votes increased by 1, and thump up highlighted green color. For UpVoting the Question 1 point of Energy is charged. 
 By clicking DownVote button number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Question User must have at least 100 points of Reputation. For DownVoting the Question 5 points of Energy is charged.  User is not able to vote for own Questions.
 
-By clicking Block button on the right side of the Question, User is voting for removing the question. To perform this action User must have Rating 100 and more. After UserBlock the question, 3 points of energy is charged.
-If User UpVote/DownVote Question, it is not possible to Block Question and vice versa. 
+By clicking Vote to delete button on the right side of the Question, User is voting for removing the question. To perform this action User must have Rating 100 and more. After User Vote to delete the question, 3 points of energy is charged.
+If User UpVote/DownVote Question, it is not possible to Vote to delete Question and vice versa. 
 
 For own created Question, Edit and Delete options are displayed. 
 By clicking on Edit button, Edit question page opens. User is able to change Community, Title, Body, add/remove tags. For Editing Question 2 points of Energy is charged.
 By clicking Delete button, Confirmation pop-up is displayed, and User is able to confirm/decline removing Question. User is able to delete Question, which doesn't have answers yet. For Deleting Question 2 points of Energy is charged.  For Deleting own Question, User is charged 10 points from RATING.
 If User's Question was UpVoted by another User, 5 points of RATING is adding, but if  User's Question was DownVoted by another User, User is charging 2 points from RATING.
 
-The Question is removing from the Forum if it got 150 Block votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki))
+The Question is removing from the Forum if it got 150 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki))
 
 ### Answers
 To post Answer User must have at least 10 points of reputation.
@@ -45,9 +45,9 @@ To post Answer User must have at least 10 points of reputation.
 The number of Answers is displayed near the Answers title. All Answers are displayed in chronological order. User's Display name, image, reputation of User who added an answer and date answering are displayed above the answer body. 
 
 On the left side number of votes is displayed for the Answer.  By clicking UpVote button number of votes increased by 1, and thump up highlighted green color. For UpVoting the Answer 1 point of Energy is charged. 
-By clicking DownVote button number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Answer User must have at least 100 points of Reputation. For DownVoting the Answer 3 points of Energy is charged.  User is not able to vote for own Answer. 1 point of RATING is charged after User DownVote Answer. In case, if User Blocked answer earlier, UpVote/DownVote options are not available.
+By clicking DownVote button number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Answer User must have at least 100 points of Reputation. For DownVoting the Answer 3 points of Energy is charged.  User is not able to vote for own Answer. 1 point of RATING is charged after User DownVote Answer. In case, if User Voteed to delete answer earlier, UpVote/DownVote options are not available.
 
-By clicking Block button, User is voting for removing this answer. To perform this action User must have Rating 100 and more. 2 points of energy are charged if User Blocks the Answer. The Answer is removing from the Forum if it got 125 Block votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki))
+By clicking Vote to delete button, User is voting for removing this answer. To perform this action User must have Rating 100 and more. 2 points of energy are charged if User Votes to delete the Answer. The Answer is removing from the Forum if it got 125 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki))
 
 For User's own Answer, Edit and Delete options are displayed. 
 By clicking on Edit button, Edit answer page opens. User is able to change the answer body. For Editing Answer, 2 points of Energy are charged.
@@ -64,4 +64,4 @@ User is able to add Comment to the Question/Answer. After adding Comment 4 point
 User is able to Edit their own added Comment. 1 point of Energy is charged if User edits the comment. 
 User is able to Delete their own created Comment. 1 point of Energy is charged if User deletes the comment. For deleting own Comment, User charges 5 points from RATING.
 
-User is able to Block Comment, by clicking button on the right side of the Comment. To perform this action User must have Rating 100 and more.  1 point of energy is charged if User Blocks the Comment. The Comment is removing from the Forum if it got 50 Block votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki))
+User is able to Vote to delete Comment, by clicking button on the right side of the Comment. To perform this action User must have Rating 100 and more.  1 point of energy is charged if User Votes to delete the Comment. The Comment is removing from the Forum if it got 50 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki))
