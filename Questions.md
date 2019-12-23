@@ -3,10 +3,10 @@
 To ask a question click 'Add question' button on the header.
 To create a new question User must have at least 10 points of Energy.
 On Ask question page specify next info:
-1. Select Community from the drop-down list - Question will be posted in selected Community
-2. Title [15-100 characters]- short summary of the question
-3. Body [25-30000 characters] - detailed description of the question
-4. Tags (at least one tag must be added) 
+* Select Community from the drop-down list - Question will be posted in selected Community
+* Title [15-100 characters]- short summary of the question
+* Body [25-30000 characters] - detailed description of the question
+* Tags (at least one tag must be added) 
 
 After all needed info is added, click 'Post question' button at the bottom of the page. 
 Question is created, 10 points of energy are charged and Question page is opened.
