@@ -11,7 +11,7 @@ If User subscribed to the Community, it is possible to Unsubscribe from the Comm
 On the Community page, the User is able to sort Communities in the list by Questions, Answers, Tags, Oldest/Newest communities and Subscribed Users. Also, User can apply filter by language or sees all Communities in the list.
 
 ### Create Community
-To create Community User needs to have at least 2500 points of reputation. By clicking 'Suggest community' button on the top right corner of the Communities page/Voting page or 'Suggest community' button at the bottom of the Communities page/Voting page. To create a new Community User must have at least 125 points of Energy.
+To create Community User needs to have at least 2500 points of reputation. By clicking 'Suggest community' button on the top right corner of the Communities page/Voting page or 'Suggest community' button at the bottom of the Communities page/Voting page User is redirected to the New Community page. To create a new Community User must have at least 125 points of Energy.
 For new Community, User needs to specify 
 * Title [3-20 characters]- Community name
 * Short description [15-100 characters]- that will be displayed on the Communities page
