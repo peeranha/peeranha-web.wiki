@@ -11,22 +11,23 @@ If User subscribed to the Community, it is possible to Unsubscribe from the Comm
 On the Community page, the User is able to sort Communities in the list by Questions, Answers, Tags, Oldest/Newest communities and Subscribed Users. Also, User can apply filter by language or sees all Communities in the list.
 
 ### Create Community
-To create Community User needs to have at least 2500 points of reputation. By clicking 'Suggest community' button on the top right corner of the Communities page/Voting page or 'Suggest community' button at the bottom of the Communities page/Voting page User is redirected to the New Community page. To create a new Community User must have at least 125 points of Energy.
+To create Community User needs to have at least 2500 points of reputation. By clicking 'Suggest community' button on the top right corner of the Communities page/Voting page or 'Suggest community' button at the bottom of the Communities page/Voting page User is redirected to the New Community page.
 For new Community, User needs to specify 
+
 * Title [3-20 characters]- Community name
 * Short description [15-100 characters]- that will be displayed on the Communities page
 * 'Why we need it?'[20-1000 characters]- more detailed description of Community
 * Community image 
 * 2-25 tags 
 
-After all needed info is added, click 'Suggest community' button at the bottom of the page. Comunity is created and displayed on the Voting page. 125 points of energy are charged.
+After all needed info is added, click 'Suggest community' button at the bottom of the page. Comunity is created and displayed on the Voting page. 
 Useful tips and FAQs are displayed on the right side of the New Community page.
 
 ### Voting
 Communities are created by community voting.
 On Communities -> Voting page, list of Communities for voting is displayed. Also, three last Communities for voting are displayed on the right side of the Communities page. 
 By clicking Upvote button, User is voting for Community creation. By clicking Downvote, User is voting for Community deletion. After User made a choice, number of votes for creation/deletion is displaying.  It is possible to change the vote, but User is not able to vote for their own created Community. 
-For vote 1 point of energy is charged.
+
 If Community was created, User gets 200 points of rating, but if Community was removed, User charges -150 points of rating.
 
 On the right side of the Voting page, Top сommunities are displayed, and User is able to Subscribe/Unsubscribe for it. 
