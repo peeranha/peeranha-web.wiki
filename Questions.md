@@ -25,32 +25,31 @@ Under the number of answers, the number of votes is displayed. Thumb up icon is 
 ### One Question
 On Question page, User's Display name, reputation (who asked the question) and asked date are displayed above the question title. By clicking on Display name, User's profile page opens. Also, related tags and Community are displayed. By clicking on Community name, all questions related to the Community are displayed.
 
-On the left side, above the Question title number of votes are displayed. By clicking UpVote button number of votes increased by 1, and thump up highlighted green color. 
+On the left side, above the Question title number of votes are displayed. Users are able to make UpVote, if they have 35 points of reputation. By clicking UpVote button number of votes increased by 1, and thump up highlighted green color. 
 
-By clicking DownVote button number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Question User must have at least 100 points of Reputation. User is not able to vote for own Questions.
+By clicking DownVote button number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Question User must have at least 100 points of Reputation, and after DownVoting 1 point of reputation is charged. User is not able to vote for own Questions.
 
-By clicking Vote to delete button on the right side of the Question, User is voting for removing the question. To perform this action User must have Rating 100 and more. If User UpVote/DownVote Question, it is not possible to Vote to delete Question and vice versa. 
+By clicking Vote to delete button on the right side of the Question, User is voting for removing the question. To perform this action User must have Rating 100 and more. If User UpVote/DownVote Question, it is not possible to Vote to delete Question and vice versa. The Question is removing from the Forum if it got 150 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki)). If Users Question was removed by voting, 15 points of rating is charging from User's reputation.
 
 For own created Question, Edit and Delete options are displayed. 
 By clicking on Edit button, Edit question page opens. User is able to change Community, Title, Body, add/remove tags. 
 By clicking Delete button, Confirmation pop-up is displayed, and User is able to confirm/decline removing Question. User is able to delete Question, which doesn't have answers yet. For Deleting own Question, User is charged 10 points from RATING.
 If User's Question was UpVoted by another User, 5 points of RATING is adding, but if  User's Question was DownVoted by another User, User is charging 2 points from RATING.
 
-The Question is removing from the Forum if it got 150 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki))
-
 ### Answers
-To post Answer User must have at least 10 points of reputation.
+
+To post Answer to the Forum Question, User must have at least 10 points of reputation. But to Answer own Question User can have 0 reputation.
 
 The number of Answers is displayed near the Answers title. All Answers are displayed in chronological order. User's Display name, image, reputation of User who added an answer and date answering are displayed above the answer body. 
 
-On the left side number of votes is displayed for the Answer.  By clicking UpVote button number of votes increased by 1, and thump up highlighted green color. 
-By clicking DownVote button number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Answer User must have at least 100 points of Reputation.  User is not able to vote for own Answer. 1 point of RATING is charged after User DownVote Answer. In case, if User Voteed to delete answer earlier, UpVote/DownVote options are not available.
+On the left side number of votes is displayed for the Answer.  By clicking UpVote button number of votes increased by 1, and thump up highlighted green color. Users are able to make UpVote, if they have 35 points of reputation. If User's Answer was UpVoted, User gets 10 points of rating.
+By clicking DownVote button number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Answer User must have at least 100 points of Reputation.  User is not able to vote for own Answer. 1 point of RATING is charged after User DownVote Answer. In case, if User Voted to delete answer earlier, UpVote/DownVote options are not available. If User's Answer was DownVoted, User charges 2 rating points.
 
-By clicking Vote to delete button, User is voting for removing this answer. To perform this action User must have Rating 100 and more. The Answer is removing from the Forum if it got 125 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki))
+By clicking Vote to delete button, User is voting for removing this answer. To perform this action User must have Rating 100 and more. The Answer is removing from the Forum if it got 125 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki)) User charges 10 points of reputation if their Answer was deleted by voting.
 
 For User's own Answer, Edit and Delete options are displayed. 
 By clicking on Edit button, Edit answer page opens. User is able to change the answer body. 
-By clicking Delete button, Confirmation pop-up is displayed, and User is able to confirm/decline removing Answer. For Deleting own Answer, User is charged 10 points from RATING.
+By clicking Delete button, Confirmation pop-up is displayed, and User is able to confirm/decline removing Answer. For Deleting own Answer, User is charged 5 points from RATING.
 If User's Answer was UpVoted by another User, 10 points of RATING is adding, but if  User's Answer was DownVoted by another User, User is charging 2 points from RATING.
 
 For own Question User can mark Answer as 'The best Answer'. For these 2 points of RATING will be added to the User Reputation. For all Users 'The best' label is displayed for a correct answer. In case, if User's Answer was selected as the best, 15 points are adding to the RATING.
