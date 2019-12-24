@@ -43,6 +43,7 @@ On the left side near the question title, for what answer was given, the number 
 _Note: The Settings tab isn't available for the User's who are using Scatter._
 
 On the Settings page, User can check authorization data. User's Email address is displayed. Password, Active Key and Owner Key are hidden. 
+_IMPORTANT: Owner key is displayed only for Users who didn't have Telos account, and used 'I don't have Telos account' option for registering._
 
 User is able to change Email. After clicking Change email link, 'Change my Email' pop-up is displayed. To change the Email, User needs to Enter code from old email, Password, and New email and click Continue button. After a successful message is displayed, User starts using new Email.
 To change Password, User needs to click Change password link and Enter code from the email. After clicking Continue button User is redirected to the Change my password pop-up. After entering Old password, New password and Confirm new password and after successfully submitting the form, the password is changed. 
