@@ -63,3 +63,5 @@ User is able to Edit their own added Comment.
 User is able to Delete their own created Comment. For deleting own Comment, User charges 5 points from RATING.
 
 User is able to Vote to delete Comment, by clicking button on the right side of the Comment. To perform this action User must have Rating 100 and more.  The Comment is removing from the Forum if it got 50 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki))
+
+User charges 5 points of rating is the Comment was removed.
