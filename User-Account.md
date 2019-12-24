@@ -12,7 +12,7 @@ On the Profile page User's main info is displayed: Display Name, Profile image, 
 * Location [3-20 characters] - Optional
 * About me [20-1000 characters] - Optional
 
-After Editing Profile, 1 point of reputation is charged.
+After Editing Profile, 1 point of Reputation is charged.
 
 If User doesn't have previously added Communities, Top Communities to join are displayed. Every Community is displayed as a plate with Community Name, Logo, number of Users and Question. Communities are sorted by the number of questions. User is able to join the Community by clicking on the Follow button on the Community plate. Also, User is able to review all Communities by clicking All Communities link at the end of the Top Communities list. By clicking on the community plate User is redirected to the Community page.
 
