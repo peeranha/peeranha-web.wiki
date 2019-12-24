@@ -1,1 +1,1 @@
-Requirements related to list of Users
+User is able to navigate to Users page from left side menu. On the Users page, total number registered on thee Peeranha is displayed near the page title. List of Users is displayed and by default is sorted by Date. It is possible to apply sorting by Reputation or Date, selecting needed option from the drop-down menu at the top right corner of the Users page. 
