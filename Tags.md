@@ -4,18 +4,23 @@ Tags for Community are displayed in the line, by popularity (number times of usi
 By clicking 'See all' button for the Community, User is redirected to the Community Tags page. Tags name and description are displayed by date added. Also, number of times used in Questions is displayed for every tag. If Description is long, User can review it fully by hovering mouse on the Tags card.  On Community Tags page User is able to search needed tag. It is possible to apply sorting by Popularity and Date. 
 
 ### Suggest Tag
-To suggest new Tag User needs to have at least 500 points of reputation. By clicking 'Suggest tag' button on the top right corner of the Tags page, Community Tags page/Voting page or 'Suggest tag' button at the bottom of the Tags page, Community Tags page/Voting page User is redirected to the _New tag_ page. To create a new Tag User must have at least 75 points of Energy. For new Tag, User needs to specify:
+To suggest new Tag User needs to have at least 500 points of reputation. By clicking 'Suggest tag' button on the top right corner of the Tags page, Community Tags page/Voting page or 'Suggest tag' button at the bottom of the Tags page, Community Tags page/Voting page User is redirected to the _New tag_ page. For new Tag, User needs to specify:
 
 * Community 
 * Name [2-15 characters]
 * Description [20-1000 characters]
 
-After all needed info is added, click 'Create tag' button at the bottom of the page. Tag is created and displayed on the Voting page. 75 points of energy are charged. 
+After all needed info is added, click 'Create tag' button at the bottom of the page. Tag is created and displayed on the Voting page.
 
 Useful tips and FAQs are displayed on the right side of the New Tag page.
 
 ### Voting
 
-Tags are created by community voting. On Community tags -> Voting page, list of Tags for voting is displayed. Also, three last Tags for voting are displayed on the right side of the Community Tags page. By clicking Upvote button, User is voting for Tag creation. By clicking Downvote, User is voting for Tag deletion. After User made a choice, number of votes for creation/deletion is displaying. It is possible to change the vote, but User is not able to vote for their own created Tag. For vote 1 point of energy is charged. If Tag was created, User gets 75 points of rating, but if Tag was removed, User charges -50 points of rating.
+Tags are created by community voting. On Community tags -> Voting page, list of Tags for voting is displayed. 
+Users are able to vote for Tags creation/deleiton if they have 35 points of raputation.
+Also, three last Tags for voting are displayed on the right side of the Community Tags page. By clicking Upvote button, User is voting for Tag creation. By clicking Downvote, User is voting for Tag deletion. After User made a choice, number of votes for creation/deletion is displaying. It is possible to change the vote, but User is not able to vote for their own created Tag. 
+Tag must get 10 vote points to be created or removed (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki))
+
+If Tag was created, User gets 75 points of rating, but if Tag was removed, User charges -50 points of rating.
 
 On the right side of the Voting page, Top Tags for the сommunity are displayed.
