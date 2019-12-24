@@ -15,7 +15,7 @@ Useful tips and FAQs are displayed on the right side of the Ask question page.
 
 ### List of Questions
 
-To navigate to All Question page, click 'All question' option on the left side menu. All Questions in the list are displayed in chronological order from the newest. By clicking Question's title, question page opens. For every Question, User's Display name, RATING (who asked the question) and asked date are displayed under the question title. By clicking on the Display name, User's profile page opens. Also, related tags and Community are displayed. By clicking on Community name, all questions related to the Community are displayed.
+To navigate to All Question page, click 'All question' option on the left side menu. All Questions in the list are displayed in chronological order from the newest. By clicking Question's title, question page opens. For every Question, User's Display name, Reputation (who asked the question) and asked date are displayed under the question title. By clicking on the Display name, User's profile page opens. Also, related tags and Community are displayed. By clicking on Community name, all questions related to the Community are displayed.
 
 To filter questions by Community, click on All questions and select Community from the list. As a result, questions on the list are related to the selected Community. On All questions drop-down, click 'Manage my communities' link to navigate to the Communities page.
 
@@ -23,45 +23,45 @@ On the left side of every Question Number of answers are displayed next to the m
 Under the number of answers, the number of votes is displayed. Thumb up icon is displayed for positive votes, the thumb down icon is displayed for negative votes.
 
 ### One Question
-On Question page, User's Display name, RATING (who asked the question) and asked date are displayed above the question title. By clicking on Display name, User's profile page opens. Also, related tags and Community are displayed. By clicking on Community name, all questions related to the Community are displayed.
+On Question page, User's Display name, Reputation (who asked the question) and asked date are displayed above the question title. By clicking on Display name, User's profile page opens. Also, related tags and Community are displayed. By clicking on Community name, all questions related to the Community are displayed.
 
-On the left side, above the Question title number of votes are displayed. Users are able to make UpVote, if they have 35 points of RATING. By clicking UpVote button number of votes increased by 1, and thump up highlighted green color. 
+On the left side, above the Question title number of votes are displayed. Users are able to make UpVote, if they have 35 points of Reputation. By clicking UpVote button number of votes increased by 1, and thump up highlighted green color. 
 
-By clicking DownVote button number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Question User must have at least 100 points of RATING, and after DownVoting 1 point of RATING is charged. User is not able to vote for own Questions.
+By clicking DownVote button number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Question User must have at least 100 points of Reputation, and after DownVoting 1 point of Reputation is charged. User is not able to vote for own Questions.
 
-By clicking Vote to delete button on the right side of the Question, User is voting for removing the question. To perform this action User must have Rating 100 and more. If User UpVote/DownVote Question, it is not possible to Vote to delete Question and vice versa. The Question is removing from the Forum if it got 150 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki)). If Users Question was removed by voting, 15 points of rating is charging from User's RATING.
+By clicking Vote to delete button on the right side of the Question, User is voting for removing the question. To perform this action User must have Reputation 100 and more. If User UpVote/DownVote Question, it is not possible to Vote to delete Question and vice versa. The Question is removing from the Forum if it got 150 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki)). If Users Question was removed by voting, 15 points of Reputation is charging from User's Reputation.
 
 For own created Question, Edit and Delete options are displayed. 
 By clicking on Edit button, Edit question page opens. User is able to change Community, Title, Body, add/remove tags. 
-By clicking Delete button, Confirmation pop-up is displayed, and User is able to confirm/decline removing Question. User is able to delete Question, which doesn't have answers yet. For Deleting own Question, User is charged 10 points from RATING.
-If User's Question was UpVoted by another User, 5 points of RATING is adding, but if  User's Question was DownVoted by another User, User is charging 2 points from RATING.
+By clicking Delete button, Confirmation pop-up is displayed, and User is able to confirm/decline removing Question. User is able to delete Question, which doesn't have answers yet. For Deleting own Question, User is charged 10 points from Reputation.
+If User's Question was UpVoted by another User, 5 points of Reputation is adding, but if  User's Question was DownVoted by another User, User is charging 2 points from Reputation.
 
 ### Answers
 
-To post Answer to the Forum Question, User must have at least 10 points of RATING. But to Answer own Question User can have 0 RATING.
+To post Answer to the Forum Question, User must have at least 10 points of Reputation. But to Answer own Question User can have 0 Reputation.
 
-The number of Answers is displayed near the Answers title. All Answers are displayed in chronological order. User's Display name, image, RATING of User who added an answer and date answering are displayed above the answer body. 
+The number of Answers is displayed near the Answers title. All Answers are displayed in chronological order. User's Display name, image, Reputation of User who added an answer and date answering are displayed above the answer body. 
 
-On the left side number of votes is displayed for the Answer.  By clicking UpVote button number of votes increased by 1, and thump up highlighted green color. Users are able to make UpVote, if they have 35 points of RATING. If User's Answer was UpVoted, User gets 10 points of rating.
-By clicking DownVote button number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Answer User must have at least 100 points of RATING.  User is not able to vote for own Answer. 1 point of RATING is charged after User DownVote Answer. In case, if User Voted to delete answer earlier, UpVote/DownVote options are not available. If User's Answer was DownVoted, User charges 2 rating points.
+On the left side number of votes is displayed for the Answer.  By clicking UpVote button number of votes increased by 1, and thump up highlighted green color. Users are able to make UpVote, if they have 35 points of Reputation. If User's Answer was UpVoted, User gets 10 points of Reputation.
+By clicking DownVote button number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Answer User must have at least 100 points of Reputation.  User is not able to vote for own Answer. 1 point of Reputation is charged after User DownVote Answer. In case, if User Voted to delete answer earlier, UpVote/DownVote options are not available. If User's Answer was DownVoted, User charges 2 Reputation points.
 
-By clicking Vote to delete button, User is voting for removing this answer. To perform this action User must have Rating 100 and more. The Answer is removing from the Forum if it got 125 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki)) User charges 10 points of RATING if their Answer was deleted by voting.
+By clicking Vote to delete button, User is voting for removing this answer. To perform this action User must have Reputation 100 and more. The Answer is removing from the Forum if it got 125 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki)) User charges 10 points of Reputation if their Answer was deleted by voting.
 
 For User's own Answer, Edit and Delete options are displayed. 
 By clicking on Edit button, Edit answer page opens. User is able to change the answer body. 
-By clicking Delete button, Confirmation pop-up is displayed, and User is able to confirm/decline removing Answer. For Deleting own Answer, User is charged 5 points from RATING.
-If User's Answer was UpVoted by another User, 10 points of RATING is adding, but if  User's Answer was DownVoted by another User, User is charging 2 points from RATING.
+By clicking Delete button, Confirmation pop-up is displayed, and User is able to confirm/decline removing Answer. For Deleting own Answer, User is charged 5 points from Reputation.
+If User's Answer was UpVoted by another User, 10 points of Reputation is adding, but if  User's Answer was DownVoted by another User, User is charging 2 points from Reputation.
 
-For own Question User can mark Answer as 'The best Answer'. For these 2 points of RATING will be added to the User RATING. For all Users 'The best' label is displayed for a correct answer. In case, if User's Answer was selected as the best, 15 points are adding to the RATING.
+For own Question User can mark Answer as 'The best Answer'. For these 2 points of Reputation will be added to the User Reputation. For all Users 'The best' label is displayed for a correct answer. In case, if User's Answer was selected as the best, 15 points are adding to the Reputation.
 Also, the best answer can be selected by the Community, based on votes (top answer among the answers with 10+ votes). 'Community choice' label is displayed at the top right corner of the answer for the best answer based on Community choice.
 
 ### Comments
-To post Comment User must have at least 35 points of RATING.
-User is able to add Comment to the Question/Answer. User can Edit own added Comment. All Comments added to the Question/Answer are displayed in chronological order.  Display name, RATING of User who added Comment, and comment date are displayed above the comment.
+To post Comment User must have at least 35 points of Reputation.
+User is able to add Comment to the Question/Answer. User can Edit own added Comment. All Comments added to the Question/Answer are displayed in chronological order.  Display name, Reputation of User who added Comment, and comment date are displayed above the comment.
 
 User is able to Edit their own added Comment. 
-User is able to Delete their own created Comment. For deleting own Comment, User charges 5 points from RATING.
+User is able to Delete their own created Comment. For deleting own Comment, User charges 5 points from Reputation.
 
-User is able to Vote to delete Comment, by clicking button on the right side of the Comment. To perform this action User must have Rating 100 and more.  The Comment is removing from the Forum if it got 50 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki))
+User is able to Vote to delete Comment, by clicking button on the right side of the Comment. To perform this action User must have Reputation 100 and more.  The Comment is removing from the Forum if it got 50 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki))
 
-User charges 5 points of rating is the Comment was removed.
+User charges 5 points of Reputation is the Comment was removed.
