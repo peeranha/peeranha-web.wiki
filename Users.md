@@ -1,1 +1,7 @@
 User is able to navigate to Users page from left side menu. On the Users page, total number registered on thee Peeranha is displayed near the page title. List of Users is displayed and by default is sorted by Date. It is possible to apply sorting by Reputation or Date, selecting needed option from the drop-down menu at the top right corner of the Users page. 
+
+For every User in the list main info is displayed: Display Name, Reputation, profile image and time how long they are registered.
+By clicking on User in the list, it is possible to review User's profile. Main info is displayed: Display Name, Profile image, Reputation rate, number of Questions/Answers, Telos account number and joined Date. 
+
+Also, if User pointed additional info - Company, Position, Location and About me are displayed. But if User didn't mention additional info, the notification 'Information about user is currently unavailable.' is displayed. If User subscribed to the Communities they are displayed on User's page, if not Community section is not displayed.
+User's Questions and Answers are displayed on the profile page. It is possible to navigate to Question/Answer by clicking on the Question title. If User didn't have Activity, 'This user has no activity yet. No answers or questions noted.' label is displayed for Activity section. 
