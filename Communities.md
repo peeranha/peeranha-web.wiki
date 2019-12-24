@@ -28,6 +28,8 @@ Communities are created by community voting.
 On Communities -> Voting page, list of Communities for voting is displayed. Also, three last Communities for voting are displayed on the right side of the Communities page. 
 By clicking Upvote button, User is voting for Community creation. By clicking Downvote, User is voting for Community deletion. After User made a choice, number of votes for creation/deletion is displaying.  It is possible to change the vote, but User is not able to vote for their own created Community. 
 
+Community needs to get 100 vote points to be created and 35 vote points to be deleted
+
 If Community was created, User gets 200 points of rating, but if Community was removed, User charges -150 points of rating.
 
 On the right side of the Voting page, Top сommunities are displayed, and User is able to Subscribe/Unsubscribe for it. 
