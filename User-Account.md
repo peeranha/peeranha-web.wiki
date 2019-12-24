@@ -6,11 +6,11 @@ After clicking on the drop-down arrow, next options are displayed: Profile, Ques
 To navigate to the User Profile page, select a Profile option from the Profile Info drop-down list.
 On the Profile page User's main info is displayed: Display Name, Profile image, Reputation rate, number of Questions/Answers, Telos account number and joined Date. User can upload new profile image (file should not exceed 2MB). Also, User can add/edit additional information: 
 
-Display name [3-20 characters]
-Company [3-20 characters] - Optional
-Position [3-20 characters] - Optional
-Location [3-20 characters] - Optional
-About me [20-1000 characters] - Optional
+* Display name [3-20 characters]
+* Company [3-20 characters] - Optional
+* Position [3-20 characters] - Optional
+* Location [3-20 characters] - Optional
+* About me [20-1000 characters] - Optional
 
 If User doesn't have previously added Communities, Top Communities to join are displayed. Every Community is displayed as a plate with Community Name, Logo, number of Users and Question. Communities are sorted by the number of questions. User is able to join the Community by clicking on the Follow button on the Community plate. Also, User is able to review all Communities by clicking All Communities link at the end of the Top Communities list. By clicking on the community plate User is redirected to the Community page.
 
@@ -43,6 +43,7 @@ On the left side near the question title, for what answer was given, the number 
 _Note: The Settings tab isn't available for the User's who are using Scatter._
 
 On the Settings page, User can check authorization data. User's Email address is displayed. Password, Active Key and Owner Key are hidden. 
+
 _IMPORTANT: Owner key is displayed only for Users who didn't have Telos account, and used 'I don't have Telos account' option for registering._
 
 User is able to change Email. After clicking Change email link, 'Change my Email' pop-up is displayed. To change the Email, User needs to Enter code from old email, Password, and New email and click Continue button. After a successful message is displayed, User starts using new Email.
