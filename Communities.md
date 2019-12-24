@@ -11,7 +11,7 @@ If User subscribed to the Community, it is possible to Unsubscribe from the Comm
 On the Community page, the User is able to sort Communities in the list by Questions, Answers, Tags, Oldest/Newest communities and Subscribed Users. Also, User can apply filter by language or sees all Communities in the list.
 
 ### Create Community
-To create Community User needs to have at least 2500 points of reputation. By clicking 'Suggest community' button on the top right corner of the Communities page/Voting page or 'Suggest community' button at the bottom of the Communities page/Voting page User is redirected to the New Community page.
+To create Community User needs to have at least 2500 points of RATING. By clicking 'Suggest community' button on the top right corner of the Communities page/Voting page or 'Suggest community' button at the bottom of the Communities page/Voting page User is redirected to the New Community page.
 For new Community, User needs to specify 
 
 * Title [3-20 characters]- Community name
@@ -26,7 +26,7 @@ Useful tips and FAQs are displayed on the right side of the New Community page.
 ### Voting
 Communities are created by community voting.
 On Communities -> Voting page, list of Communities for voting is displayed. Also, three last Communities for voting are displayed on the right side of the Communities page. 
-Users are able to vote for Community creation/deletion if they have 100 points of reputation.
+Users are able to vote for Community creation/deletion if they have 100 points of RATING.
 By clicking Upvote button, User is voting for Community creation. By clicking Downvote, User is voting for Community deletion. After User made a choice, number of votes for creation/deletion is displaying.  It is possible to change the vote, but User is not able to vote for their own created Community. 
 
 Community needs to get 100 vote points to be created and 35 vote points to be deleted
