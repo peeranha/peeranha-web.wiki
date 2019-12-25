@@ -1,12 +1,11 @@
-![](s3://images.peeranha.io/doc/HeaderProfile.png)
-
+![](https://s3.amazonaws.com/images.peeranha.io/doc/HeaderProfile.png)
 The User's Profile info is displayed on the top right corner of the page on the application header. 
 User's photo/general avatar, Display Name and Reputation are displayed on the header (1).
 After clicking on the drop-down arrow, next options are displayed: Profile, Questions, Answers, Settings and Log out. In case if User is registered using Scatter 'Settings' option is not displayed (2).
 
 ### Profile
 
-![](s3://images.peeranha.io/doc/ProfileMain.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/ProfileMain.png)
 
 To navigate to the User Profile page, select a Profile option from the Profile Info drop-down list (3).
 On the Profile page User's main info is displayed: Display Name, Profile image, Reputation rate, number of Questions/Answers, Telos account number and joined Date (4). User can upload new profile image (file should not exceed 2MB)(5). Also, User can add/edit (6) additional information (5): 
