@@ -46,9 +46,11 @@ On the right side near the Question number on answers is displayed. Also, the la
 By clicking on the Question title User is redirected to the question page.
 
 ### Answers
-The number of answers is displayed near the page title. Answers are displayed as a list, ordered by newest date.
-Under the question title, for what answer was given, date when the answer was given and the community are displayed.
-On the left side near the question title, for what answer was given, the number of votes is displayed. If the correct answer was selected, a green checkmark is displayed under the number of votes. If User gave the best answer, the crown icon is displayed.
+
+![](https://s3.amazonaws.com/images.peeranha.io/doc/User_Answers.png)
+The number of answers is displayed near the page title (24). Answers are displayed as a list, ordered by newest date.
+Under the question title, for what answer was given, date when the answer was given and the community are displayed (25).
+On the left side near the question title, for what answer was given, the number of votes is displayed (26). If the correct answer was selected, a green checkmark is displayed under the number of votes (27). If User gave the best answer, the crown icon is displayed.
 
 ### Settings
 
