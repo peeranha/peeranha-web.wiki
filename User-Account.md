@@ -67,6 +67,9 @@ User is able to change Email. After clicking Change email link (30), 'Change my 
 To change Password, User needs to click Change password link (31) and Enter code from the email. After clicking Continue button User is redirected to the Change my password pop-up. After entering Old password, New password and Confirm new password and after successfully submitting the form, the password is changed. 
 
 Tooltips are shown near the Active and Owner Keys (32). 
-To show Active key, User needs to click Show link and enter password (33). After submitting the form, Active key is displayed.  Owner key is displaye only if User registered with option with 'I don't have Telos account'. To show Owner key, User needs to click Show link (34), enter code from email and password. After submitting the form, Owner key is displayed. User is able to copy Active/Owner key by clicking Copy link. By clicking Hide link, Active/Owner key is hidden. Also, if User navigated to another page, keys are hidden after returning to the Settings page.
+To show Active key, User needs to click Show link and enter password (33). After submitting the form, Active key is displayed.  Owner key is displayed only if User registered with option 'I don't have Telos account'. To show Owner key, User needs to click Show link (34), enter code from email and password. After submitting the form, Owner key is displayed. User is able to copy Active/Owner key by clicking Copy link (35,36). By clicking Hide link (37,38), Active/Owner key is hidden. Also. If User navigated to another page, keys are hidden after returning to the Settings page.
 
-User is able to delete account 
+User is able to remove account from Peeranha. By clicking Delete button (39), User submits the form with email, to send verification code.
+
+![](https://s3.amazonaws.com/images.peeranha.io/doc/Profile_Delete.png)
+On 'Are you leaving?' pop-up, User enters verification code from email (40), Password (41), checks both checkboxes (42) and clicks Submit button (43). After that User is redirected to Questions page and is not logged to the system. User will not be able to log in to the Peeranha. But all Users Questions/Answers are kept.
