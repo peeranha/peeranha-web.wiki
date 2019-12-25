@@ -37,10 +37,12 @@ By clicking on any activity, User is redirected to the question or answer.
 Under the list of recent activity, there are two links - questions and answers are displayed to review all questions/answers (18).
 
 ### Questions
-The number of asked questions is displayed near the page title. Questions are displayed as a list, ordered by newest date.
-Under the question title, date when the question was asked and community must be displayed.
-On the left side near the question title, number of votes is displayed. If the correct answer was selected, green checkmark is displayed under the number of votes.
-On the right side near the Question number on answers is displayed. Also, the last answer date and User who answered the question are displayed.
+
+![](https://s3.amazonaws.com/images.peeranha.io/doc/User_Questions.png)
+The number of asked questions is displayed near the page title (19). Questions are displayed as a list, ordered by newest date.
+Under the question title, date when the question was asked and community must be displayed (20).
+On the left side near the question title, number of votes is displayed (21). If the correct answer was selected, green checkmark is displayed under the number of votes (22).
+On the right side near the Question number on answers is displayed. Also, the last answer date and User who answered the question are displayed (23).
 By clicking on the Question title User is redirected to the question page.
 
 ### Answers
