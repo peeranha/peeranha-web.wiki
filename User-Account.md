@@ -54,14 +54,19 @@ On the left side near the question title, for what answer was given, the number 
 
 ### Settings
 
+![](https://s3.amazonaws.com/images.peeranha.io/doc/Profile_Settings.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/Profile_Settings_CopyHide.png)
+
 _Note: The Settings tab isn't available for the User's who are using Scatter._
 
-On the Settings page, User can check authorization data. User's Email address is displayed. Password, Active Key and Owner Key are hidden. 
+On the Settings page, User can check authorization data. User's Email address is displayed (28). Password, Active Key and Owner Key are hidden (29). 
 
 _IMPORTANT: Owner key is displayed only for Users who didn't have Telos account, and used 'I don't have Telos account' option for registering._
 
-User is able to change Email. After clicking Change email link, 'Change my Email' pop-up is displayed. To change the Email, User needs to Enter code from old email, Password, and New email and click Continue button. After a successful message is displayed, User starts using new Email.
-To change Password, User needs to click Change password link and Enter code from the email. After clicking Continue button User is redirected to the Change my password pop-up. After entering Old password, New password and Confirm new password and after successfully submitting the form, the password is changed. 
+User is able to change Email. After clicking Change email link (30), 'Change my Email' pop-up is displayed. To change the Email, User needs to Enter code from old email, Password, and New email and click Continue button. After a successful message is displayed, User starts using new Email.
+To change Password, User needs to click Change password link (31) and Enter code from the email. After clicking Continue button User is redirected to the Change my password pop-up. After entering Old password, New password and Confirm new password and after successfully submitting the form, the password is changed. 
 
-Tooltips are shown near the Active and Owner Keys. 
-To show Active key, User needs to click Show link and enter password. After submitting the form, Active key is displayed.  To show Owner key, User needs to click Show link, enter code from email and password. After submitting the form, Owner key is displayed. User is able to copy Active/Owner key by clicking Copy link. By clicking Hide link, Active/Owner key is hidden. Also, if User navigated to another page, keys are hidden after returning to the Settings page.
+Tooltips are shown near the Active and Owner Keys (32). 
+To show Active key, User needs to click Show link and enter password (33). After submitting the form, Active key is displayed.  Owner key is displaye only if User registered with option with 'I don't have Telos account'. To show Owner key, User needs to click Show link (34), enter code from email and password. After submitting the form, Owner key is displayed. User is able to copy Active/Owner key by clicking Copy link. By clicking Hide link, Active/Owner key is hidden. Also, if User navigated to another page, keys are hidden after returning to the Settings page.
+
+User is able to delete account 
