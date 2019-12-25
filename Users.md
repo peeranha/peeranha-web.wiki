@@ -10,4 +10,5 @@ Also, if User pointed additional info - Company, Position, Location and About me
 
 All User's activities are displayed in the Posts section. User's Questions (7,8) and Answers (9,10) are displayed on the profile page.  It is possible to navigate to Question/Answer by clicking on the Question title. 
 
-If User didn't have Activity, 'This user has no activity yet. No answers or questions noted.' label is displayed for Activity section. 
+![](https://s3.amazonaws.com/images.peeranha.io/doc/User_NoActivity.png)
+If User didn't have Activity, 'This user has no activity yet. No answers or questions noted.' label is displayed for Activity section (11). 
