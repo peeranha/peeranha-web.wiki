@@ -26,12 +26,11 @@ If User doesn't have previously added Communities, Top Communities to join are d
 If User previously joined some Communities, a list of subscribed Communities is displayed and number of User's Communities is displayed near the Community title (10). 
 Communities are displayed as a plate with Community Name and Logo. To join more Communities User needs to click Subscribe to more link at the end of the Communities list (11). By clicking on the community plate, User is redirected to the Community page.
 
-
-Under the Community section, a recent User's Activity is displayed. 
-The question mark near the activity means that User asked a question.
+Under the Community section, a recent User's Activity is displayed (12). 
+The question mark near the activity means that User asked a question (13).
 Comment icon with "A" inside means that User answered the question.
-Comment icon with a checkmark inside means that User's answer to this question was selected as the best answer.
-Near every activity number of votes is displayed.
+Comment icon with a checkmark inside means that User's answer to this question was selected as the best answer (14).
+Near every activity number of votes is displayed (15).
 The activity time is displayed on the right side of the section. 
 By clicking on any activity, User is redirected to the question or answer.
 Under the list of recent activity, there are two links - questions and answers are displayed to review all questions/answers.
