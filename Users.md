@@ -3,7 +3,7 @@
 User is able to navigate to Users page from left side menu (1). On the Users page, total number registered on the Peeranha is displayed near the page title. List of Users is displayed and by default is sorted by Date. It is possible to apply sorting by Reputation or Date, selecting the needed option from the drop-down menu at the top right corner of the Users page (2).
 For every User in the list main info is displayed: Display Name, Reputation, profile image and time how long they are registered (3).
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/ReviewUser.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/Review_User.png)
 By clicking on User in the list, it is possible to review User's profile. Main info is displayed: Display Name, Profile image, Reputation rate, number of Questions/Answers, Telos account number and joined Date (4). 
 
 Also, if User pointed additional info - Company, Position, Location and About me are displayed (5). But if User didn't mention additional info, the notification 'Information about user is currently unavailable.' is displayed. If User subscribed to the Communities they are displayed on User's page (6), if not Community section is not displayed.
