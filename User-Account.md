@@ -22,8 +22,10 @@ After Editing Profile (6), 1 point of Reputation is charged.
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/Profile_TopCommunities.png)
 If User doesn't have previously added Communities, Top Communities to join are displayed (7). Every Community is displayed as a plate with Community Name, Logo, number of Users and Question (8). Communities are sorted by the number of questions. User is able to join the Community by clicking on the Subscribe button on the Community plate (9). Also, if there are more than 9 Communities, User is able to review all Communities by clicking 'All Communities' link at the end of the Top Communities list. By clicking on the community plate User is redirected to the Community page.
 
-If User previously joined some Communities, a number of User's Communities is displayed near the Community title. 
-Communities are displayed as a plate with Community Name and Logo. To join more Communities User needs to click Subscribe to more link at the end of the Communities list. By clicking on the community plate, User is redirected to the Community page.
+![](https://s3.amazonaws.com/images.peeranha.io/doc/Profile_SubscribedCommunities.png)
+If User previously joined some Communities, a list of subscribed Communities is displayed and number of User's Communities is displayed near the Community title (10). 
+Communities are displayed as a plate with Community Name and Logo. To join more Communities User needs to click Subscribe to more link at the end of the Communities list (11). By clicking on the community plate, User is redirected to the Community page.
+
 
 Under the Community section, a recent User's Activity is displayed. 
 The question mark near the activity means that User asked a question.
