@@ -29,15 +29,18 @@ To filter questions by Community, click on Questions title (15) and select Commu
 
 
 ### One Question
-On Question page, User's Display name, Reputation (who asked the question) and asked date are displayed above the question title. By clicking on Display name, User's profile page opens. Also, related tags and Community are displayed. By clicking on Community name, all questions related to the Community are displayed.
 
-On the left side, above the Question title number of votes are displayed. Users are able to make UpVote, if they have 35 points of Reputation. By clicking UpVote button number of votes increased by 1, and thump up highlighted green color. 
+![](https://s3.amazonaws.com/images.peeranha.io/doc/OneQuestion.png)
+On Question page, User's Display name, Reputation (who asked the question) and asked date are displayed above the question title (20). By clicking on Display name, User's profile page opens. Also, related tags and Community are displayed (21). By clicking on Community name, all questions related to the Community are displayed.
 
-By clicking DownVote button number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Question User must have at least 100 points of Reputation, and after DownVoting 1 point of Reputation is charged. User is not able to vote for own Questions.
+On the left side, above the Question title number of votes are displayed (23). Users are able to make UpVote (22), if they have 35 points of Reputation. By clicking UpVote button number of votes increased by 1, and thump up highlighted green color. 
 
-By clicking Vote to delete button on the right side of the Question, User is voting for removing the question. To perform this action User must have Reputation 100 and more. If User UpVote/DownVote Question, it is not possible to Vote to delete Question and vice versa. The Question is removing from the Forum if it got 150 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki)). If Users Question was removed by voting, 15 points of Reputation is charging from User's Reputation.
+By clicking DownVote button (24), number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Question User must have at least 100 points of Reputation, and after DownVoting 1 point of Reputation is charged. User is not able to vote for own Questions.
 
-For own created Question, Edit and Delete options are displayed. 
+By clicking Vote to delete button (25) on the right side of the Question, User is voting for removing the question. To perform this action User must have Reputation 100 and more. If User UpVote/DownVote Question, it is not possible to Vote to delete Question and vice versa. The Question is removing from the Forum if it got 150 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki)). If Users Question was removed by voting, 15 points of Reputation is charging from User's Reputation.
+
+![](https://s3.amazonaws.com/images.peeranha.io/doc/OneQuestion_Own.png)
+For own created Question, Edit (26) and Delete (27) options are displayed. 
 By clicking on Edit button, Edit question page opens. User is able to change Community, Title, Body, add/remove tags. 
 By clicking Delete button, Confirmation pop-up is displayed, and User is able to confirm/decline removing Question. User is able to delete Question, which doesn't have answers yet. For Deleting own Question, User is charged 10 points from Reputation.
 If User's Question was UpVoted by another User, 5 points of Reputation is adding, but if  User's Question was DownVoted by another User, User is charging 2 points from Reputation.
