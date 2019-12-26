@@ -1,10 +1,12 @@
 ### Sign Up
+
+![](https://s3.amazonaws.com/images.peeranha.io/doc/SignUp.png)
 User is able to navigate to the registration page by clicking the 'Sign Up' button at the header.
-On Sign Up page User is able to check most asked questions by clicking links to the question on the left side of the page. 
-If User already has an account, it is possible to Log in from the registration page.
+On Sign Up page User is able to check most asked questions by clicking links to the question on the left side of the page (1). 
+If User already has an account, it is possible to Log in from the registration page (2).
 For the Sign Up User has two options: 
-- Create an account using email
-- Create an account using Scatter
+- Create an account using email (3)
+- Create an account using Scatter (4)
 
 #### Sign Up with Email
 To Sign up with Email, User enters an email address on the Registration page. To validate entered email, the verification code is sent to the User's email address. User submits a form with the code on the application side. After that User can continue registration with own EOS account (I have EOS account), or I don't have EOS account (for this case EOS account will be created for the User)
