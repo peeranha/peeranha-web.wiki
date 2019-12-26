@@ -1,26 +1,32 @@
 ### Ask Question
+To ask a question click 'Ask question' button on the header.
 
-To ask a question click 'Add question' button on the header.
+![](https://s3.amazonaws.com/images.peeranha.io/doc/AskQuestion.png)
 On Ask question page specify next info:
-* Select Community from the drop-down list - Question will be posted in selected Community
-* Title [15-100 characters]- short summary of the question
-* Body [25-30000 characters] - detailed description of the question
-* Tags (at least one tag must be added) 
+* Select Community from the drop-down list (1) - Question will be posted in selected Community
+* Title [15-100 characters] (2)- short summary of the question
+* Body [25-30000 characters] (3) - detailed description of the question
+* Tags (at least one tag must be added and up to 5) (6)
+
+User is able to edit text in Body section using the toolbar (4). How the entered text will be looked after publishing, User can review in the Preview section (5).
 
 After all needed info is added, click 'Post question' button at the bottom of the page. 
 Question is created and Question page is opened.
 On Ask Question page, on Community drop-down, click 'Manage my communities' link to navigate to the Communities page.
-To suggest a new tag, click the 'Suggest tag' option at the bottom of the Ask Question page.
+To suggest a new tag, click the 'Suggest tag' option at the bottom of the Ask Question page (7).
 Useful tips and FAQs are displayed on the right side of the Ask question page.
 
 ### List of Questions
 
-To navigate to All Question page, click 'All question' option on the left side menu. All Questions in the list are displayed in chronological order from the newest. By clicking Question's title, question page opens. For every Question, User's Display name, Reputation (who asked the question) and asked date are displayed under the question title. By clicking on the Display name, User's profile page opens. Also, related tags and Community are displayed. By clicking on Community name, all questions related to the Community are displayed.
+![](https://s3.amazonaws.com/images.peeranha.io/doc/QustionsList.png)
+To navigate to Questions page, click 'Questions' option on the left side menu (8). Questions in the list are displayed in chronological order from the newest. By clicking Question's title, question page opens (9). For every Question, User's Display name, Reputation (who asked the question) and asked date are displayed under the question title (10). By clicking on the Display name, User's profile page opens. Also, related tags and Community are displayed (11). By clicking on Community name, all questions related to the Community are displayed.
 
-To filter questions by Community, click on All questions and select Community from the list. As a result, questions on the list are related to the selected Community. On All questions drop-down, click 'Manage my communities' link to navigate to the Communities page.
+On the left side of every Question Number of answers are displayed next to the message icon (12). If the best answer was selected for the Question, a green checkmark is displayed inside the message icon (13).
+Under the number of answers, the number of votes is displayed (14). Thumb up icon is displayed for positive votes, the thumb down icon is displayed for negative votes.
 
-On the left side of every Question Number of answers are displayed next to the message icon. If the best answer was selected for the Question, a green checkmark is displayed inside the message icon.
-Under the number of answers, the number of votes is displayed. Thumb up icon is displayed for positive votes, the thumb down icon is displayed for negative votes.
+![](https://s3.amazonaws.com/images.peeranha.io/doc/QuestionFilter.png)
+To filter questions by Community, click on Questions title (15) and select Community from the list (18) or user search community option (16). As a result, questions on the list are related to the selected Community. By default All communities option is selected (17). On Questions drop-down, click 'Manage my communities' link (19) to navigate to the Communities page.
+
 
 ### One Question
 On Question page, User's Display name, Reputation (who asked the question) and asked date are displayed above the question title. By clicking on Display name, User's profile page opens. Also, related tags and Community are displayed. By clicking on Community name, all questions related to the Community are displayed.
