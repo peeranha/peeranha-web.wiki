@@ -1,7 +1,9 @@
-To navigate to Tags page, click 'Tags' option on the left side menu. On the Tags page list of Communities with related Tags are displayed with a total number of Tags for every community.
+![](https://s3.amazonaws.com/images.peeranha.io/doc/Tags.png)
+
+To navigate to Tags page, click 'Tags' option on the left side menu _(1)_. On the Tags page list of Communities with related Tags are displayed with a total number of Tags for every community.
 Tags for Community are displayed in the line, by popularity (number times of using is displayed under the Tag). 
 
-By clicking 'See all' button for the Community, User is redirected to the Community Tags page. Tags name and description are displayed by date added. Also, number of times used in Questions is displayed for every tag. If Description is long, User can review it fully by hovering mouse on the Tags card.  On Community Tags page User is able to search needed tag. It is possible to apply sorting by Popularity and Date. 
+By clicking 'See all' button _(2)_ for the Community, User is redirected to the Community Tags page. Tags name and description are displayed by date added. Also, number of times used in Questions is displayed for every tag. If Description is long, User can review it fully by hovering mouse on the Tags card.  On Community Tags page User is able to search needed tag. It is possible to apply sorting by Popularity and Date. 
 
 ### Suggest Tag
 To suggest new Tag User needs to have at least 500 points of reputation. By clicking 'Suggest tag' button on the top right corner of the Tags page, Community Tags page/Voting page or 'Suggest tag' button at the bottom of the Tags page, Community Tags page/Voting page User is redirected to the _New tag_ page. For new Tag, User needs to specify:
