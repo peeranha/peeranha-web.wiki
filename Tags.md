@@ -23,7 +23,7 @@ Useful tips and FAQs are displayed on the right side of the New Tag page.
 
 ### Voting
 
-**add image here (tags_Voting)**![](https://s3.amazonaws.com/images.peeranha.io/doc/TagsVoting.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/TagsVoting.png)
 Tags are created by community voting. On Community tags -> Voting page, a list of Tags for voting is displayed. 
 Users are able to vote for Tags creation/deletion if they have 35 points of Reputation.
 Also, three last Tags for voting are displayed on the right side of the Community Tags page _(10)_. By clicking Upvote button _(18)_, User is voting for Tag creation. By clicking Downvote _(19)_, User is voting for Tag deletion. After User made a choice, number of votes for creation _(20)_ /deletion _(21)_ is displaying. It is possible to change the vote, but User is not able to vote for their own created Tag. 
