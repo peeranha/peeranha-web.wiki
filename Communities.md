@@ -11,17 +11,18 @@ If User subscribed to the Community, it is possible to Unsubscribe from the Comm
 On the Community page, the User is able to sort Communities in the list by Questions, Answers, Tags, Oldest/Newest communities and Subscribed Users _(4)_. Also, User can apply filter by language or sees all Communities in the list _(3)_.
 
 ### Create Community
-To create Community User needs to have at least 2500 points of Reputation. By clicking 'Suggest community' button on the top right corner of the Communities page/Voting page or 'Suggest community' button at the bottom of the Communities page/Voting page User is redirected to the New Community page.
-For new Community, User needs to specify 
+![](https://s3.amazonaws.com/images.peeranha.io/doc/NewCommunity.png)
+To create Community User needs to have at least 2500 points of Reputation. By clicking 'Suggest community' button on the top right corner of the Communities page_(2)_/Voting page_()_ or 'Suggest community' button at the bottom of the Communities page _(11)_/Voting page _()_ User is redirected to the New Community page.
+For new Community, User needs to specify:
 
-* Title [3-20 characters]- Community name
-* Short description [15-100 characters]- that will be displayed on the Communities page
-* 'Why we need it?'[20-1000 characters]- more detailed description of Community
-* Community image 
-* 2-25 tags 
+* Title [3-20 characters]- Community name _(13)_
+* Short description [15-100 characters] _(14)_ - that will be displayed on the Communities page
+* 'Why we need it?'[20-1000 characters] _(15)_ - more detailed description of Community
+* Community image _(16)_
+* 2-25 tags _(18)_ (5 tags are required to add if User want to add more, use One more tag link _(19)_)
 
-After all needed info is added, click 'Suggest community' button at the bottom of the page. Comunity is created and displayed on the Voting page. 
-Useful tips and FAQs are displayed on the right side of the New Community page.
+After all needed info is added, click 'Suggest community' button _(20)_ at the bottom of the page. Comunity is created and displayed on the Voting page. 
+Useful tips and FAQs are displayed on the right side of the New Community page _(17)_.
 
 ### Voting
 Communities are created by community voting.
