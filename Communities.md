@@ -1,14 +1,14 @@
 ### Communities
 Communities are an area on the website dedicated to question and answers for a specific topic.
-To navigate to Communities page, click 'Communities' option on the left side menu. 
-On the **Community** page list of Communities is displayed with a short description for every Community. Main info is displayed for Communities: number of subscribed Users, number of Question/Answers/Tags, community age. 
+To navigate to Communities page, click 'Communities' option on the left side menu _(1)_. 
+On the **Community** page list of Communities is displayed with a short description for every Community _(5)_. Main info is displayed for Communities: number of subscribed Users, number of Question/Answers/Tags, community age _(6)_. 
 
-By clicking Questions link on the community desctiption, User is redirecting to the page with all questions related to this Community.
-By clicking Tags link on the community desctiption, User is redirecting to the page with all tags related to this Community.
+By clicking Questions link _(8)_ on the community description, User is redirecting to the page with all questions related to this Community.
+By clicking Tags link _(9)_ on the community description, User is redirecting to the page with all tags related to this Community.
 
-On the Communities page, User is able to Subscribe to the Community, by clicking Subscribe button on the right side near the interested Community. Dark blue checkmark is displayed on the right side near the Community, if User is Subscribed to the Community. All Questions from the subscribed Community are displayed on My Feed page for the User. 
-If User subscribed to the Community, it is possible to Unsubscribe from the Community, by clicking dark blue checkmark button. After that Questions from the Community are not displayed on My Feed page.
-On the Community page, the User is able to sort Communities in the list by Questions, Answers, Tags, Oldest/Newest communities and Subscribed Users. Also, User can apply filter by language or sees all Communities in the list.
+On the Communities page, User is able to Subscribe to the Community, by clicking Subscribe button _(10)_ on the right side near the interested Community. Dark blue checkmark is displayed on the right side near the Community _(7)_ if User is Subscribed to the Community. All Questions from the subscribed Community are displayed on My Feed page for the User. 
+If User subscribed to the Community, it is possible to Unsubscribe from the Community, by clicking dark blue checkmark button _(7)_. After that Questions from the Community are not displayed on My Feed page.
+On the Community page, the User is able to sort Communities in the list by Questions, Answers, Tags, Oldest/Newest communities and Subscribed Users _(4)_. Also, User can apply filter by language or sees all Communities in the list _(3)_.
 
 ### Create Community
 To create Community User needs to have at least 2500 points of Reputation. By clicking 'Suggest community' button on the top right corner of the Communities page/Voting page or 'Suggest community' button at the bottom of the Communities page/Voting page User is redirected to the New Community page.
