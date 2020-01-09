@@ -72,7 +72,9 @@ Also, the best answer can be selected by the Community, based on votes (top answ
 
 ### Comments
 To post Comment User must have at least 35 points of Reputation.
-User is able to add Comment to the Question/Answer. User can Edit own added Comment. All Comments added to the Question/Answer are displayed in chronological order.  Display name, Reputation of User who added Comment, and comment date are displayed above the comment.
+User is able to add Comment to the Question/Answer.
+After clicking 'Add comment' link, text area is appearing, where User enters Comment text and clicks Post comment button. 
+User can Edit own added Comment. All Comments added to the Question/Answer are displayed in chronological order.  Display name, Reputation of User who added Comment, and comment date are displayed above the comment.
 
 User is able to Edit their own added Comment. 
 User is able to Delete their own created Comment. For deleting own Comment, User charges 5 points from Reputation.
