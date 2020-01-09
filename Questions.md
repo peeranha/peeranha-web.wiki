@@ -30,7 +30,7 @@ To filter questions by Community, click on Questions title _(15)_ and select Com
 
 ### One Question
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/OneQuestion.png)
+
 On Question page, User's Display name, Reputation (who asked the question) and asked date are displayed above the question title _(20)_. By clicking on Display name, User's profile page opens. Also, related tags and Community are displayed _(21)_. By clicking on Community name, all questions related to the Community are displayed.
 
 On the left side, above the Question title number of votes are displayed _(23)_. Users are able to make UpVote _(22)_ if they have 35 points of Reputation. By clicking UpVote button number of votes increased by 1, and thump up highlighted green color. 
@@ -47,7 +47,7 @@ If User's Question was UpVoted by another User, 5 points of Reputation is adding
 
 ### Answers
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/Answers.png)
+
 To post Answer to the Forum Question, User must have at least 10 points of Reputation. But to Answer own Question User can have 0 Reputation.
 
 User enters answer text to textarea _(39)_ and is able to edit text using the toolbar _(40)_. How the entered text will be looked after posting an answer, User can review in the Preview section _(41)_. After all needed info is added, click 'Post question' button _(42)_ at the bottom of the page and Answer displays under Answer section.
