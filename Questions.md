@@ -47,7 +47,7 @@ If User's Question was UpVoted by another User, 5 points of Reputation is adding
 
 ### Answers
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/Answers.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/answers.png)
 To post Answer to the Forum Question, User can have 0 points of Reputation. But to Answer own Question User can have 0 Reputation.
 
 User enters answer text to textarea _(39)_ and is able to edit text using the toolbar _(40)_. How the entered text will be looked after posting an answer, User can review in the Preview section _(41)_. After all needed info is added, click 'Post question' button _(42)_ at the bottom of the page and Answer displays under Answer section.
