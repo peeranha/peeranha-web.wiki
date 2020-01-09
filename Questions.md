@@ -47,17 +47,17 @@ If User's Question was UpVoted by another User, 5 points of Reputation is adding
 
 ### Answers
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/Answers.png)
+
 To post Answer to the Forum Question, User must have at least 10 points of Reputation. But to Answer own Question User can have 0 Reputation.
 
-User enters answer text to textarea _(39)_ and is able to edit text using the toolbar _(40)_. How the entered text will be looked after posting answer, User can review in the Preview section _(41)_. After all needed info is added, click 'Post question' button _(42)_ at the bottom of the page and Answer displays under Answer section.
+User enters answer text to textarea _(39)_ and is able to edit text using the toolbar _(40)_. How the entered text will be looked after posting an answer, User can review in the Preview section _(41)_. After all needed info is added, click 'Post question' button _(42)_ at the bottom of the page and Answer displays under Answer section.
 
 The total number of Answers for the Question is displayed near the Answers title _(28)_. All Answers are displayed in chronological order. User's Display name, image, Reputation of User who added an answer and date answering are displayed above the answer body _(30)_. 
 
 On the left side number of votes is displayed for the Answer _(35)_.  By clicking UpVote button _(34)_ number of votes increased by 1, and thump up highlighted green color. Users are able to make UpVote, if they have 35 points of Reputation. If User's Answer was UpVoted, User gets 10 points of Reputation.
 By clicking DownVote button _(36)_ number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Answer User must have at least 100 points of Reputation.  User is not able to vote for own Answer. 1 point of Reputation is charged after User DownVote Answer. In case, if User Voted to delete answer earlier, UpVote/DownVote options are not available. If User's Answer was DownVoted, User charges 2 Reputation points.
 
-User is not able to vote for own Answer _(29)_.
+User is not able to vote for their own Answer _(29)_.
 
 By clicking Vote to delete button _(37)_, User is voting for removing this answer. To perform this action User must have Reputation 100 and more. The Answer is removing from the Forum if it got 125 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki)) User charges 10 points of Reputation if their Answer was deleted by voting.
 
