@@ -30,7 +30,7 @@ To filter questions by Community, click on Questions title _(15)_ and select Com
 
 ### One Question
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/OneQuestion.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/One_Question.png)
 On Question page, User's Display name, Reputation (who asked the question) and asked date are displayed above the question title _(20)_. By clicking on Display name, User's profile page opens. Also, related tags and Community are displayed _(21)_. By clicking on Community name, all questions related to the Community are displayed.
 
 On the left side, above the Question title number of votes are displayed _(23)_. Users are able to make UpVote _(22)_ if they have 35 points of Reputation. By clicking UpVote button number of votes increased by 1, and thump up highlighted green color. 
@@ -72,7 +72,7 @@ Also, the best answer can be selected by the Community, based on votes (top answ
 
 ### Comments
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/Comments.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/comments.png)
 To post Comment User must have at least 35 points of Reputation.
 User is able to add Comment to the Question _(47)_/Answer _(53)_.
 After clicking 'Add comment' link _(47)_, _(53)_, text area is appearing _(48)_, where User enters Comment text and clicks Post comment button. 
