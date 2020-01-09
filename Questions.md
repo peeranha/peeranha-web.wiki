@@ -71,14 +71,16 @@ If the best answer wasn't selected for the User's Question, 'Mark the best answe
 Also, the best answer can be selected by the Community, based on votes (top answer among the answers with 10+ votes). 'Community choice' label _(38)_ is displayed at the top right corner of the answer for the best answer based on Community choice.
 
 ### Comments
+
+![](https://s3.amazonaws.com/images.peeranha.io/doc/Comments.png)
 To post Comment User must have at least 35 points of Reputation.
-User is able to add Comment to the Question/Answer.
-After clicking 'Add comment' link, text area is appearing, where User enters Comment text and clicks Post comment button. 
-User can Edit own added Comment. All Comments added to the Question/Answer are displayed in chronological order.  Display name, Reputation of User who added Comment, and comment date are displayed above the comment.
+User is able to add Comment to the Question _(47)_/Answer _(53)_.
+After clicking 'Add comment' link _(47)_, _(53)_, text area is appearing _(48)_, where User enters Comment text and clicks Post comment button. 
+All Comments added to the Question/Answer are displayed in chronological order _(49)_.  Display name, Reputation of User who added Comment, and comment date are displayed above the comment _(44)_.
 
-User is able to Edit their own added Comment. 
-User is able to Delete their own created Comment. For deleting own Comment, User charges 5 points from Reputation.
+User can Edit own added Comment _(45)_, _(51)_.
+User is able to Delete their own created Comment _(46)_, _(52)_. For deleting own Comment, User charges 5 points from Reputation.
 
-User is able to Vote to delete Comment, by clicking button on the right side of the Comment. To perform this action User must have Reputation 100 and more.  The Comment is removing from the Forum if it got 50 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki))
+User is able to Vote to delete Comment, by clicking button on the right side of the Comment _(50)_. To perform this action User must have Reputation 100 and more.  The Comment is removing from the Forum if it got 50 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki))
 
 User charges 5 points of Reputation is the Comment was removed.
