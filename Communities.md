@@ -27,7 +27,7 @@ Useful tips and FAQs are displayed on the right side of the New Community page _
 
 ### Voting
 Communities are created by community voting.
-On Communities -> Voting page, list of Communities for voting is displayed. Also, three last Communities for voting are displayed on the right side of the Communities page. 
+On Communities -> Voting page, list of Communities for voting is displayed. Also, three last Communities for voting are displayed on the right side of the Communities page _(12)_. 
 Users are able to vote for Community creation/deletion if they have 100 points of Reputation.
 By clicking Upvote button, User is voting for Community creation. By clicking Downvote, User is voting for Community deletion. After User made a choice, number of votes for creation/deletion is displaying.  It is possible to change the vote, but User is not able to vote for their own created Community. 
 
