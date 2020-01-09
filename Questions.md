@@ -66,7 +66,8 @@ By clicking on Edit button _(31)_, Edit answer page opens. User is able to chang
 By clicking Delete button _(32)_, Confirmation pop-up is displayed, and User is able to confirm/decline removing Answer. For Deleting own Answer, User is charged 5 points from Reputation.
 If User's Answer was UpVoted by another User, 10 points of Reputation is adding, but if  User's Answer was DownVoted by another User, User is charging 2 points from Reputation.
 
-For own Question User can mark Answer as 'The best Answer'. For these 2 points of Reputation will be added to the User Reputation. For all Users 'The best' label _(33)_ is displayed for a correct answer. In case, if User's Answer was selected as the best, 15 points are adding to the Reputation.
+For own Question, correct Answer User can 'Mark as the best' _(33)_. For these 2 points of Reputation will be added to the User Reputation. For all Users 'Marked as the best' label is displayed for a correct answer. In case, if User's Answer was selected as the best, 15 points are adding to the Reputation.
+If the best answer wasn't selected for the User's Question, 'Mark the best answer to this question and earn +2 reputation points' label is displayed above the Question title.
 Also, the best answer can be selected by the Community, based on votes (top answer among the answers with 10+ votes). 'Community choice' label _(38)_ is displayed at the top right corner of the answer for the best answer based on Community choice.
 
 ### Comments
