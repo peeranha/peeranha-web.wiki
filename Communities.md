@@ -13,7 +13,7 @@ On the Community page, the User is able to sort Communities in the list by Quest
 
 ### Create Community
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/NewCommunity.png)
-To create Community User needs to have at least 500 points of Reputation. By clicking 'Suggest community' button on the top right corner of the Communities page_(2)_/Voting page _(21)_ or 'Suggest community' button at the bottom of the Communities page _(11)_/Voting page _(27)_ User is redirected to the New Community page.
+To create Community User needs to have at least 500 points of Reputation. By clicking 'Suggest community' button on the top right corner of the Communities page _(2)_ /Voting page _(21)_ or 'Suggest community' button at the bottom of the Communities page _(11)_/Voting page _(27)_ User is redirected to the New Community page.
 For new Community, User needs to specify:
 
 * Title [3-20 characters]- Community name _(13)_
@@ -30,7 +30,7 @@ Useful tips and FAQs are displayed on the right side of the New Community page _
 Communities are created by community voting.
 On Communities -> Voting page, list of Communities for voting is displayed. Also, three last Communities for voting are displayed on the right side of the Communities page _(12)_. 
 Users are able to vote for Community creation/deletion if they have 100 points of Reputation.
-By clicking Upvote button _(25)_, User is voting for Community creation. By clicking Downvote_(26)_, User is voting for Community deletion. After User made a choice, a number of votes for creation _(22)_/deletion _(23)_ is displaying.  It is possible to change the vote, but User is not able to vote for their own created Community. 
+By clicking Upvote button _(25)_, User is voting for Community creation. By clicking Downvote _(26)_, User is voting for Community deletion. After User made a choice, a number of votes for creation _(22)_ /deletion _(23)_ is displaying.  It is possible to change the vote, but User is not able to vote for their own created Community. 
 
 Community needs to get 100 vote points to be created and 35 vote points to be deleted
 
