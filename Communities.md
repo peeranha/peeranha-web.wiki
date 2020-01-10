@@ -13,7 +13,7 @@ On the Community page, the User is able to sort Communities in the list by Quest
 
 ### Create Community
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/NewCommunity.png)
-To create Community User needs to have at least 500 points of Reputation. By clicking 'Suggest community' button on the top right corner of the Communities page_(2)_/Voting page_(21)_ or 'Suggest community' button at the bottom of the Communities page _(11)_/Voting page _(27)_ User is redirected to the New Community page.
+To create Community User needs to have at least 500 points of Reputation. By clicking 'Suggest community' button on the top right corner of the Communities page_(2)_/Voting page _(21)_ or 'Suggest community' button at the bottom of the Communities page _(11)_/Voting page _(27)_ User is redirected to the New Community page.
 For new Community, User needs to specify:
 
 * Title [3-20 characters]- Community name _(13)_
