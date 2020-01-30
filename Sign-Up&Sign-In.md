@@ -36,26 +36,26 @@ After submitting a registration form with needed information, the Telos account 
 #### Sign Up with Wallet
 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/SignUp_WithWallet_1.png)
-To Sign Up with the wallet, User has to install Scatter/Sqlr application on the PC, and Telos account is added to the wallet. On the Sign Up page, User selects registration with wallet and on Scatter/Sqrl modal window that appears, allows reviewing information. User is redirected to the next registration page, where the Telos name is displayed _(15)_, and User needs to enter Display name [3-20 characters] _(16)_.  After checking the checkbox _(17)_ and submitting the form registration is completed and User is logged in and redirected to the Questions page. 
+To Sign Up with the wallet, User has to install Scatter/Sqlr application on the PC, and Telos account is added to the wallet. On the Sign Up page, User selects registration with wallet and on Scatter/Sqrl modal window that appears, allows reviewing information. User is redirected to the next registration page, where the Telos name is displayed _(15)_, and User needs to enter Display name [3-20 characters] _(16)_ and optional Referral code _(14)_ (see 'I have Telos account' section to check the referral feature).  After checking the checkbox _(17)_ and submitting the form registration is completed and User is logged in and redirected to the Questions page. 
 
 ###  Sign In 
 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/LogIn_1.png)
 To log in to the system, User clicks the 'Sign In' button on the header. On the 'Log in' modal window User has two options to Sign In:
 - Login using email _(18)_
-- Login using Scatter _(19)_
+- Login using wallet _(19)_
 
 ####  Sign In with Email
 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/LogInWithEmail_1.png)
 To log in with email, User enters a valid email _(20)_, that was used during the registration, and valid Password _(21)_. User is able to check 'Stay signed in' option _(22_). After clicking Continue button, User is successfully logged in and redirected to the All Question page. User's info is displayed on the header instead of Log In and Sign Up buttons.
 
-If User doesn't remember password, Forgot password option is on the Log in form _(23)_. On Log in form User still can use Scatter to log in _(24)_.
+If User doesn't remember password, Forgot password option is on the Log in form _(23)_. On Log in form User still can use wallet to log in _(24)_.
 
 #### Sign In with Wallet
-To log in with Scatter, User clicks Scatter button on the Log In form _(19,24)_ and confirm login with selected Telos account on the Scatter window. After that, User is logged to the system and redirected to the All questions page.  User's info is displayed on the header instead of Log In and Sign Up buttons.
+To log in with Scatter/Sqrl, User clicks wallet button on the Log In form _(19,24)_ and confirm login with selected Telos account on the Scatter/Sqrl window. After that, User is logged to the system and redirected to the All questions page.  User's info is displayed on the header instead of Log In and Sign Up buttons.
 
-When User is trying to Log in with Telos account added to Scatter, but not registered on Peeranha, system is redirecting User to Sing Up with Scatter page.
+When User is trying to Log in with Telos account added to Scatter/Sqrl, but not registered on Peeranha, system is redirecting User to Sing Up with Scatter/Sqrl page.
 
 ### Forgot Password
 
