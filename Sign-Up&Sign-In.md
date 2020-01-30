@@ -22,7 +22,7 @@ To complete registration, User also sets password [8-100 characters] _(8)_ and c
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/SignUp_DisplayName_1.png)
 
 After submitting a registration form with needed information, User is set up the Display name [3-20 characters] _(13)_.
-If User navigates to the Sign Up by referral link from another User, Referral code field _(14)_ is populated with the code. Also, User can change or use another Referral code. If User registered with referral code, both (inviter and invited) Users get 100 PEES to reward (at the end of the paid out period) after invited User gets 35 rating points.  
+If User navigates to the Sign Up by referral link from another User, Referral code field _(14)_ is populated with the code. Also, User can change or use another Referral code. If User registered with referral code, both (inviter and invited) Users get 100 PEERs to reward (at the end of the paid out period) after invited User gets 35 rating points.  
 After submitting the form User registered and is logged in to the system. User is placed on All Questions page.
 
 #### I don't have Telos account
