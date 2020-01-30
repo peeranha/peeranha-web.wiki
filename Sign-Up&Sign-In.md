@@ -1,6 +1,6 @@
 ### Sign Up
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/SignUp.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/SignUp_1.png)
 User is able to navigate to the registration page by clicking the 'Sign Up' button at the header.
 On Sign Up page User is able to check most asked questions by clicking links to the question on the left side of the page _(1)_. 
 If User already has an account, it is possible to Log in from the registration page _(2)_.
@@ -14,7 +14,7 @@ To Sign up with Email, User enters an email address on the Registration page. To
 
 #### I have Telos account 
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/IHaveTelosAcc.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/IHaveTelosAcc_1.png)
 User, who has Telos account provides Telos name _(5)_, Telos Active Private Key _(6)_ for the registration.
 Master key is generated for every User registering with email _(7)_. User needs to save Master key carefully. (Master key is needed for restoring forgot password).
 To complete registration, User also sets passwords [8-100 characters] _(8)_ and checks checkboxes to confirm that Master key is saved and Privacy Policy is accepted _(9)_. 
@@ -25,7 +25,7 @@ After submitting a registration form with needed information, User is set up the
 
 #### I don't have Telos account
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/IDontHaveTelosAcc.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/IDontHaveTelosAcc_1.png)
 User, who doesn't have Telos account clicks 'I don't have Telos account' button on the left side section and continue registration. 
 User needs to save Master key it carefully _(10_). (Master key is needed for restoring forgot password).
 To complete registration, User also sets passwords [8-100 characters] _(11)_ and checks checkboxes to confirm that Master key is saved and Privacy Policy is accepted _(12)_.
@@ -33,19 +33,19 @@ After submitting a registration form with needed information, the Telos account 
 
 #### Sign Up with Scatter
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/SignUp_WithScatter.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/SignUp_WithWallet.png)
 To Sign Up with the Scatter, User has installed Scatter application on the PC, and Telos account is added to the wallet. On the Sign Up page, User selects registration with Scatter and on Scatter modal window that appears, allows reviewing information. User is redirected to the next registration page, where the Telos name is displayed _(14)_, and User needs to enter Display name [3-20 characters] _(15)_.  After checking the checkbox _(17)_ and submitting the form registration is completed and User is logged in and redirected to the Questions page. 
 
 ###  Sign In 
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/LogIn.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/LogIn_1.png)
 To log in to the system, User clicks the 'Sign In' button on the header. On the 'Log in' modal window User has two options to Sign In:
 - Login using email _(18)_
 - Login using Scatter _(19)_
 
 ####  Sign In with Email
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/LogInWithEmail.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/LogInWithEmail_1.png)
 To log in with email, User enters a valid email _(20)_, that was used during the registration, and valid Password _(21)_. User is able to check 'Stay signed in' option _(22_). After clicking Continue button, User is successfully logged in and redirected to the All Question page. User's info is displayed on the header instead of Log In and Sign Up buttons.
 
 If User doesn't remember password, Forgot password option is on the Log in form _(23)_. On Log in form User still can use Scatter to log in _(24)_.
