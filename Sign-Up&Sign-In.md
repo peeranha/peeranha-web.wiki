@@ -6,7 +6,7 @@ On Sign Up page User is able to check most asked questions by clicking links to 
 If User already has an account, it is possible to Log in from the registration page _(2)_.
 For the Sign Up User has two options: 
 - Create an account using email _(3)_
-- Create an account using Scatter _(4)_
+- Create an account using Wallet (Scatter or Sqrl) _(4)_
 
 #### Sign Up with Email
 
@@ -17,9 +17,9 @@ To Sign up with Email, User enters an email address on the Registration page. To
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/IHaveTelosAcc_1.png)
 User, who has Telos account provides Telos name _(5)_, Telos Active Private Key _(6)_ for the registration.
 Master key is generated for every User registering with email _(7)_. User needs to save Master key carefully. (Master key is needed for restoring forgot password).
-To complete registration, User also sets passwords [8-100 characters] _(8)_ and checks checkboxes to confirm that Master key is saved and Privacy Policy is accepted _(9)_. 
+To complete registration, User also sets password [8-100 characters] _(8)_ and checks checkboxes to confirm that Master key is saved and Privacy Policy is accepted _(9)_. 
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/SignUp_DisplayName.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/SignUp_DisplayName_1.png)
 
 After submitting a registration form with needed information, User is set up the Display name [3-20 characters] _(13)_ and is logged in to the system. User is placed on All Questions page.
 
