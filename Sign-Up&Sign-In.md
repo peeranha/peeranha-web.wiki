@@ -52,7 +52,7 @@ To log in with email, User enters a valid email _(20)_, that was used during the
 
 If User doesn't remember password, Forgot password option is on the Log in form _(23)_. On Log in form User still can use Scatter to log in _(24)_.
 
-#### Sign In with Scatter
+#### Sign In with Wallet
 To log in with Scatter, User clicks Scatter button on the Log In form _(19,24)_ and confirm login with selected Telos account on the Scatter window. After that, User is logged to the system and redirected to the All questions page.  User's info is displayed on the header instead of Log In and Sign Up buttons.
 
 When User is trying to Log in with Telos account added to Scatter, but not registered on Peeranha, system is redirecting User to Sing Up with Scatter page.
