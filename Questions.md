@@ -1,16 +1,17 @@
 ### Ask Question
 To ask a question click 'Ask question' button on the header.
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/AskQuestion.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/AskQuestion_1.png)
 On Ask question page specify next info:
 * Select Community from the drop-down list _(1)_ - Question will be posted in selected Community
+* Select the type of Question: General or Expert _(1.1)_
 * Title [15-100 characters] _(2)_- short summary of the question
 * Body [25-30000 characters] _(3)_ - detailed description of the question
 * Tags (at least one tag must be added and up to 5) _(6)_
 
 User is able to edit text in Body section using the toolbar _(4)_. How the entered text will be looked after publishing, User can review in the Preview section _(5)_.
 
-After all needed info is added, click 'Post question' button at the bottom of the page. 
+After all needed info is added, click 'Post question' button at the bottom of the page (7.1). 
 Question is created and Question page is opened.
 On Ask Question page, on Community drop-down, click 'Manage my communities' link to navigate to the Communities page.
 To suggest a new tag, click the 'Suggest tag' option at the bottom of the Ask Question page _(7)_.
