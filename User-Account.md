@@ -74,6 +74,6 @@ User is able to remove account from Peeranha. By clicking Delete button _(39)_, 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/Profile_Delete.png)
 On 'Are you leaving?' pop-up, User enters verification code from email _(40)_, Password _(41)_, checks both checkboxes _(42)_ and clicks Submit button _(43)_. After that User is redirected to Questions page and is not logged to the system. User will not be able to log in to the Peeranha. But all Users Questions/Answers are kept.
 
-https://s3.amazonaws.com/images.peeranha.io/doc/Settings_ReferralProgram.png
+![](https://s3.amazonaws.com/images.peeranha.io/doc/Settings_ReferralProgram.png)
 On Settings tab, Referral Program section is displayed for all Users. Referral link _(44)_ and Referral code are displayed. User is able to copy _(46)_ link or code. 
  
