@@ -59,7 +59,7 @@ On the left side near the question title, for what answer was given, the number 
 
 _Note: The Settings tab isn't available for the User's who are using Scatter._
 
-On the Settings page, User can check authorization data. User's Email address is displayed _(28)_. Password, Active Key and Owner Key are hidden _(29)_. 
+On the Settings page, User can check **Authorization Data**. User's Email address is displayed _(28)_. Password, Active Key and Owner Key are hidden _(29)_. 
 
 _IMPORTANT: Owner key is displayed only for Users who didn't have Telos account, and used 'I don't have Telos account' option for registering._
 
@@ -75,5 +75,5 @@ User is able to remove account from Peeranha. By clicking Delete button _(39)_, 
 On 'Are you leaving?' pop-up, User enters verification code from email _(40)_, Password _(41)_, checks both checkboxes _(42)_ and clicks Submit button _(43)_. After that User is redirected to Questions page and is not logged to the system. User will not be able to log in to the Peeranha. But all Users Questions/Answers are kept.
 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/Settings_ReferralProgram.png)
-On Settings tab, Referral Program section is displayed for all Users. Referral link _(44)_ and Referral code are displayed. User is able to copy _(46)_ link or code. 
+On Settings tab, **Referral Program** section is displayed for all Users. Referral link _(44)_ and Referral code are displayed. User is able to copy _(46)_ link or code. 
  
