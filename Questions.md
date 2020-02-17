@@ -19,8 +19,8 @@ Useful tips and FAQs are displayed on the right side of the Ask question page.
 
 ### List of Questions
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/QustionsList.png)
-To navigate to Questions page, click 'Questions' option on the left side menu _(8)_. Questions in the list are displayed in chronological order from the newest. By clicking Question's title, question page opens _(9)_. For every Question, User's Display name, Reputation (who asked the question) and asked date are displayed under the question title _(10)_. By clicking on the Display name, User's profile page opens. Also, related tags and Community are displayed _(11)_. By clicking on Community name, all questions related to the Community are displayed.
+![](https://s3.amazonaws.com/images.peeranha.io/doc/QustionsList_1.png)
+To navigate to Questions page, click 'Questions' option on the left side menu _(8)_. Questions in the list are displayed in chronological order from the newest. Expert Questions are marked with Expert label _(9.1)_ and blue border. By clicking Question's title, question page opens _(9)_. For every Question, User's Display name, Reputation (who asked the question) and asked date are displayed under the question title _(10)_. By clicking on the Display name, User's profile page opens. Also, related tags and Community are displayed _(11)_. By clicking on Community name, all questions related to the Community are displayed.
 
 On the left side of every Question Number of answers are displayed next to the message icon _(12)_. If the best answer was selected for the Question, a green checkmark is displayed inside the message icon _(13)_.
 Under the number of answers, the number of votes is displayed _(14)_. Thumb up icon is displayed for positive votes, the thumb down icon is displayed for negative votes.
