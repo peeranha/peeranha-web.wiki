@@ -32,19 +32,22 @@ To filter questions by Community, click on Questions title _(15)_ and select Com
 ### One Question
 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/One_Question.png)
+For Expert Questions Expert label is displayed on the Question page.
+
 On Question page, User's Display name, Reputation (who asked the question) and asked date are displayed above the question title _(20)_. By clicking on Display name, User's profile page opens. Also, related tags and Community are displayed _(21)_. By clicking on Community name, all questions related to the Community are displayed.
 
 On the left side, above the Question title number of votes are displayed _(23)_. Users are able to make UpVote _(22)_ if they have 35 points of Reputation. By clicking UpVote button number of votes increased by 1, and thump up highlighted green color. 
 
 By clicking DownVote button _(24)_, number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Question User must have at least 100 points of Reputation, and after DownVoting 1 point of Reputation is charged. User is not able to vote for own Questions.
 
-By clicking Vote to delete button _(25)_ on the right side of the Question, User is voting for removing the question. To perform this action User must have Reputation 100 and more. If User UpVote/DownVote Question, it is not possible to Vote to delete Question and vice versa. The Question is removing from the Forum if it got 150 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki)). If Users Question was removed by voting, 15 points of Reputation is charging from User's Reputation.
+By clicking Vote to delete button _(25)_ on the right side of the Question, User is voting for removing the question. To perform this action User must have Reputation 100 and more. If User UpVote/DownVote Question, it is not possible to Vote to delete Question and vice versa. The Question is removing from the Forum if it got 150 Vote to delete votes (impact depends on User status. See [Home page](https://github.com/peeranha/peeranha-web/wiki)). If Users Question was removed by voting, 2 points of Reputation is charging from User's Reputation.
 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/OneQuestion_Own.png)
 For own created Question, Edit _(26)_ and Delete _(27)_ options are displayed. 
 By clicking on Edit button, Edit question page opens. User is able to change Community, Title, Body, add/remove tags. 
-By clicking Delete button, Confirmation pop-up is displayed, and User is able to confirm/decline removing Question. User is able to delete Question, which doesn't have answers yet. For Deleting own Question, User is charged 10 points from Reputation.
-If User's Question was UpVoted by another User, 5 points of Reputation is adding, but if  User's Question was DownVoted by another User, User is charging 2 points from Reputation.
+By clicking Delete button, Confirmation pop-up is displayed, and User is able to confirm/decline removing Question. User is able to delete Question, which doesn't have answers yet. For Deleting own Question, User is charged 1 point from Reputation.
+If User's Expert Question was UpVoted by another User, 5 points of Reputation is adding, and if General Question was UpVoted, 1 point of Reputation is adding
+But if  User's General Question was DownVoted by another User, User is charging 1 point from Reputation and if Expert Question was DownVoted 1 point from Reputation is charging.
 
 ### Answers
 
@@ -55,8 +58,12 @@ User enters answer text to textarea _(39)_ and is able to edit text using the to
 
 The total number of Answers for the Question is displayed near the Answers title _(28)_. All Answers are displayed in chronological order. User's Display name, image, Reputation of User who added an answer and date answering are displayed above the answer body _(30)_. 
 
-On the left side number of votes is displayed for the Answer _(35)_.  By clicking UpVote button _(34)_ number of votes increased by 1, and thump up highlighted green color. Users are able to make UpVote, if they have 35 points of Reputation. If User's Answer was UpVoted, User gets 10 points of Reputation.
-By clicking DownVote button _(36)_ number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Answer User must have at least 100 points of Reputation.  User is not able to vote for own Answer. 1 point of Reputation is charged after User DownVote Answer. In case, if User Voted to delete answer earlier, UpVote/DownVote options are not available. If User's Answer was DownVoted, User charges 2 Reputation points.
+On the left side number of votes is displayed for the Answer _(35)_.  By clicking UpVote button _(34)_ number of votes increased by 1, and thump up highlighted green color. Users are able to make UpVote, if they have 35 points of Reputation. If User's Answer to Expert Question was UpVoted, User gets 10 points of Reputation, and if Answer to General Question was UpVoted, 2 points of Reputation is adding.
+By clicking DownVote button _(36)_ number of votes decreased by 1, and thump up highlighted red color. For DownVoting the Answer User must have at least 100 points of Reputation.  User is not able to vote for own Answer. 1 point of Reputation is charged after User DownVote Answer. In case, if User Voted to delete answer earlier, UpVote/DownVote options are not available. 
+
+If User's Answer to Expert Question was UpVoted by another User, 10 points of Reputation is adding, and if Answer to general Question was UpVoted, 2 points of Reputation is adding.
+
+If User's Answer to Expert Question was DownVoted, User charges 2 Reputation points, and if Answer to General Question was DownVoted, 1 point is charging.
 
 User is not able to vote for their own Answer _(29)_.
 
@@ -65,10 +72,9 @@ By clicking Vote to delete button _(37)_, User is voting for removing this answe
 For User's own Answer, Edit and Delete options are displayed. 
 By clicking on Edit button _(31)_, Edit answer page opens. User is able to change the answer body. 
 By clicking Delete button _(32)_, Confirmation pop-up is displayed, and User is able to confirm/decline removing Answer. For Deleting own Answer, User is charged 5 points from Reputation.
-If User's Answer was UpVoted by another User, 10 points of Reputation is adding, but if  User's Answer was DownVoted by another User, User is charging 2 points from Reputation.
 
-For own Question, correct Answer User can 'Mark as the best' _(33)_. For these 2 points of Reputation will be added to the User Reputation. For all Users 'Marked as the best' label is displayed for a correct answer. In case, if User's Answer was selected as the best, 15 points are adding to the Reputation.
-If the best answer wasn't selected for the User's Question, 'Mark the best answer to this question and earn +2 reputation points' label is displayed above the Question title.
+For own Question, correct Answer User can 'Mark as the best' _(33)_. For these 2 points of Reputation will be added to the User Reputation if it is Expert Question and 1 Reputation point if it is General Question. For all Users 'Marked as the best' label is displayed for a correct answer. In case, if User's Answer was selected as the best, 15 points are adding to the Reputation if it is Expert Question and 3 Reputation points if it is General Question.
+If the best answer wasn't selected for the User's Question, 'Mark the best answer to this question and earn reputation points' label is displayed above the Question title.
 Also, the best answer can be selected by the Community, based on votes (top answer among the answers with 10+ votes). 'Community choice' label _(38)_ is displayed at the top right corner of the answer for the best answer based on Community choice.
 
 ### Comments
