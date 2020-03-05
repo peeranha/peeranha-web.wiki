@@ -1,8 +1,9 @@
 ### Communities
-![](https://s3.amazonaws.com/images.peeranha.io/doc/Communities.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/Communities_1.png)
 Communities are an area on the website dedicated to question and answers for a specific topic.
 To navigate to Communities page, click 'Communities' option on the left side menu _(1)_. 
 On the **Community** page list of Communities is displayed with a short description for every Community _(5)_. Main info is displayed for Communities: number of subscribed Users, number of Question/Answers/Tags, community age _(6)_. 
+Community with single-mode option highlighted with a blue border and link to the community is displayed under Community description _(5.1)_. By clicking Community title or link, User is redirecting to the separate domain for this Community.
 
 By clicking Questions link _(8)_ on the community description, User is redirecting to the page with all questions related to this Community.
 By clicking Tags link _(9)_ on the community description, User is redirecting to the page with all tags related to this Community.
