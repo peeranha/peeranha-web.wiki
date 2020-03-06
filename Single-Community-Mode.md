@@ -9,7 +9,10 @@ Community has a brand logo that tells us which community are we in.
 Questions section contains questions that are related to the community with Single Mode. 
 
 When asking a question User doesn't have the option to choose Community.
-Tags section contains tags that are related to the community with Single Mode.
+
+On Tags page, tags that are related to the community with Single mode are displayed.
 When suggesting a tag User doesn't have the option to choose Community.
 
 Users section contains only users that are subscribed to the community.
+
+Actions like asking/answering Question, voting/editing/deleting Questions/Answers/Comments, Suggesting tags, Updating profile, are synchronizing for single-mode community and Main Peeranha.
