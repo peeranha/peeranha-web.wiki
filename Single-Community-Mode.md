@@ -1,5 +1,5 @@
 Single Community Mode is an area of the website dedicated to question and answers for a specific community. 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/SCM_1.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/SCM_2.png)
 
 To navigate to a Community that has Single Mode User can either use Communities section of Peeranha (Community with Single Mode has a blue border and a link to their sub-domain) or manually proceed to it using specific sub-domain (e.g. https://telos.peeranha.io/). 
 
