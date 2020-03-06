@@ -18,4 +18,4 @@ Users section contains only users that are subscribed to the community.
 
 Actions like asking/answering Question, voting/editing/deleting Questions/Answers/Comments, Suggesting tags, Updating profile, are synchronizing for single-mode community and Main Peeranha.
 
-To navigate to Main mode from single mode, User can use My feed (only for logged Users), All questions, All communities links on the top right side. 
+To navigate to Main mode from single mode, User can use My feed (only for logged Users), All questions, All communities links on the top right side _(2)_. 
