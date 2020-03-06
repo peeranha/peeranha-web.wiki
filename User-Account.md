@@ -32,13 +32,17 @@ The question mark near the activity means that User asked a question _(13)_.
 Comment icon with "A" inside means that User answered the question _(14)_.
 Comment icon with a checkmark inside means that User's answer to this question was selected as the best answer _(15)_.
 Near every activity number of votes is displayed _(16)_.
-The activity time is displayed on the right side of the section _(17)_. 
+The activity time is displayed on the right side of section _(17)_. 
 By clicking on any activity, User is redirected to the question or answer.
 Under the list of recent activity, there are two links - questions and answers are displayed to review all questions/answers _(18)_.
+
+### My communities
+After selecting My communities from the Profile Info drop-down list, User is redirected to the Profile page, Communities section - if User subscribed to some communities and to the Top Communities, in case User is not subscribed to any community.
 
 ### Questions
 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/User_Questions.png)
+To navigate to the User Questions page, select a Questions option from the Profile Info drop-down list, or click Questions tab from the profile page.
 The number of asked questions is displayed near the page title _(19)_. Questions are displayed as a list, ordered by newest date.
 Under the question title, date when the question was asked and community must be displayed _(20)_.
 On the left side near the question title, number of votes is displayed _(21)_. If the correct answer was selected, green checkmark is displayed under the number of votes _(22)_.
@@ -48,6 +52,7 @@ By clicking on the Question title User is redirected to the question page.
 ### Answers
 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/User_Answers.png)
+To navigate to the User Answers page, select a Answers option from the Profile Info drop-down list, or click Answers tab from the profile page.
 The number of answers is displayed near the page title _(24)_. Answers are displayed as a list, ordered by newest date.
 Under the question title, for what answer was given, date when the answer was given and the community are displayed _(25)_.
 On the left side near the question title, for what answer was given, the number of votes is displayed _(26)_. If the correct answer was selected, a green checkmark is displayed under the number of votes _(27)_. If User gave the best answer, the crown icon is displayed.
@@ -59,6 +64,7 @@ On the left side near the question title, for what answer was given, the number 
 
 _Note: The Settings tab isn't available for the User's who are using Scatter._
 
+To navigate to the User Settings page, select a Settings option from the Profile Info drop-down list, or click Settings tab from the profile page.
 On the Settings page, User can check **Authorization Data**. User's Email address is displayed _(28)_. Password, Active Key and Owner Key are hidden _(29)_. 
 
 _IMPORTANT: Owner key is displayed only for Users who didn't have Telos account, and used 'I don't have Telos account' option for registering._
