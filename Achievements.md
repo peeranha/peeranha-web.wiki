@@ -1,6 +1,6 @@
 
 | name                 | id | limit(prod/test) | description            |
-| ---------------------|:--:| :---------------:| :--------------------  |
+| ---------------------|:--:| :--------------- | :--------------------  |
 | QUESTION_ASKED       | 1  | unlimited/2      |                        |
 | ANSWER_GIVEN         | 2  | unlimited/10     |                        |
 | CORRECT_ANSWER       | 3  | unlimited/5      |                        |
