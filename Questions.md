@@ -7,16 +7,16 @@ On Ask question page specify next info:
 * If the Community allows, select the type of Question: General or Expert _(2)_, if the Community restricts the type of community choice, the next message is displayed: "You can ask only _general/expert_ questions in this community".
 * Title [15-100 characters] _(3)_- short summary of the question
 * Body [25-30000 characters] _(4)_ - detailed description of the question
-* Tags (at least one tag must be added and up to 5) _(6)_
+* Tags (at least one tag must be added and up to 5) _(5)_
 
-User is able to edit text in Body section using the toolbar _(4.1)_. How the entered text will be looked after publishing, User can review in the Preview section _(5)_.
+User is able to edit text in Body section using the toolbar _(4.1)_. How the entered text will be looked after publishing, User can review in the Preview section _(4.2)_.
 
-User is able to Promote the question for the indicated amount of hours _(8)_, and it will be pinned to the top of the questions list filtered by the chosen community and in its Single Community Mode. 1 hour of the promotion costs 2 PEER tokens.
+User is able to Promote the question for the indicated amount of hours _(6)_, and it will be pinned to the top of the questions list filtered by the chosen community and in its Single Community Mode. 1 hour of the promotion costs 2 PEER tokens.
 
-After all needed info is added, click 'Post question' button at the bottom of the page (9). 
+After all needed info is added, click 'Post question' button at the bottom of the page (7). 
 Question is created and Question page is opened.
 On Ask Question page, on Community drop-down, click 'Manage my communities' link to navigate to the Communities page.
-To suggest a new tag, click the 'Suggest tag' option at the bottom of the Ask Question page _(7)_.
+To suggest a new tag, click the 'Suggest tag' option at the bottom of the Ask Question page _(5.1)_.
 Useful tips and FAQs are displayed on the right side of the Ask question page.
 
 ### List of Questions
