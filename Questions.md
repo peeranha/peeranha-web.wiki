@@ -11,7 +11,7 @@ On Ask question page specify next info:
 
 User is able to edit text in Body section using the toolbar _(4.1)_. How the entered text will be looked after publishing, User can review in the Preview section _(5)_.
 
-User is able to Promote the question for the indicated amount of hours, and it will be pinned to the top of the questions list filtered by the chosen community and in its Single Community Mode. 1 hour of the promotion costs 2 PEER tokens.
+User is able to Promote the question for the indicated amount of hours _(8)_, and it will be pinned to the top of the questions list filtered by the chosen community and in its Single Community Mode. 1 hour of the promotion costs 2 PEER tokens.
 
 After all needed info is added, click 'Post question' button at the bottom of the page (9). 
 Question is created and Question page is opened.
