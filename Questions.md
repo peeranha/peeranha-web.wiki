@@ -4,7 +4,7 @@ To ask a question click 'Ask question' button on the header.
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/AskQuestion_1.png)
 On Ask question page specify next info:
 * Select Community from the drop-down list _(1)_ - Question will be posted in selected Community
-* Select the type of Question: General or Expert _(1.1)_
+* If the Community allows, select the type of Question: General or Expert _(1.1)_, if the Community restricts the type of community choice, the next message is displayed: "You can ask only _general/expert_ questions in this community".
 * Title [15-100 characters] _(2)_- short summary of the question
 * Body [25-30000 characters] _(3)_ - detailed description of the question
 * Tags (at least one tag must be added and up to 5) _(6)_
