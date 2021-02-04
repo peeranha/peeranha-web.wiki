@@ -1,7 +1,7 @@
 ### Ask Question
 To ask a question click 'Ask question' button on the header.
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/AskQuestion_1.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/AskQuestion1(1).png)
 On Ask question page specify next info:
 * Select Community from the drop-down list _(1)_ - Question will be posted in selected Community
 * If the Community allows, select the type of Question: General or Expert _(2)_, if the Community restricts the type of community choice, the next message is displayed: "You can ask only _general/expert_ questions in this community".
