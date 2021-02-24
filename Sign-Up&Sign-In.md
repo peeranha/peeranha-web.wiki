@@ -41,14 +41,17 @@ To Sign Up with the wallet, User has to install Scatter/Sqlr application on the 
 ###  Sign In 
 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/SignIn_1(1).png)
+
 To log in to the system, User clicks the 'Sign In' button on the header. On the 'Log in' modal window User has two options to Sign In:
 - Login using email _(18)_
 - Login using wallet _(19)_
+
 If User doesn`t have an account yet, it is possible to Sign Up from the Log In modal _(20)_.
 
 ####  Sign In with Email
 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/SignIn_Email(1).png)
+
 To log in with email, User enters a valid email _(21)_, that was used during the registration, and valid Password _(22)_. User is able to check 'Stay signed in' option _(23)_. After clicking Continue button, User is successfully logged in and redirected to the My Feed page. User's info is displayed on the header instead of Log In and Sign Up buttons.
 
 If User doesn't remember password, Forgot password option is on the Log in form _(24)_.
