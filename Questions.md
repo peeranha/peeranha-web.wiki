@@ -30,6 +30,8 @@ Under the number of answers, the number of votes is displayed _(14)_. Thumb up i
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/QuestionFilter.png)
 To filter questions by Community, click on Questions title _(15)_ and select Community from the list _(18)_ or user search community option _(16)_. As a result, questions on the list are related to the selected Community. By default, All communities option is selected _(17)_. On Questions drop-down, click 'Manage my communities' link _(19)_ to navigate to the Communities page.
 
+![](https://s3.amazonaws.com/images.peeranha.io/doc/QuestionList_PromotedQuestions(1).png)
+If the Question List is filtered by the Community _(15.1)_, which has the Promoted Questions, their duplicates are pinned to the top of the questions list _(15.2)_. The duplicates of the Promoted questions are highlighted by the special border and have a 'Promoted' label. Maximum 3 Promoted Questions can be displayed at the time. If there are more than 3 Promoted Questions at the Community, 3 of them are randomly displaying and changing every time when User reloads the page.
 
 ### One Question
 
