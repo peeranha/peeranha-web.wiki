@@ -1,12 +1,12 @@
 ### Sign Up
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/SignUp_1.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/SignUp_1(1).png)
 User is able to navigate to the registration page by clicking the 'Sign Up' button at the header.
 On Sign Up page User is able to check most asked questions by clicking links to the question on the left side of the page _(1)_. 
 If User already has an account, it is possible to Log in from the registration page _(2)_.
 For the Sign Up User has two options: 
 - Create an account using email _(3)_
-- Create an account using Wallet (Scatter or Sqrl) _(4)_
+- Create an account using Wallet (Scatter, Sqrl, Wombat, or KeyCat) _(4)_
 
 #### Sign Up with Email
 
