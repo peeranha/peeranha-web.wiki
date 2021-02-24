@@ -1,16 +1,16 @@
 ### Communities
-![](https://s3.amazonaws.com/images.peeranha.io/doc/Communities_1.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/Communities_1(1).png)
 Communities are an area on the website dedicated to question and answers for a specific topic.
 To navigate to Communities page, click 'Communities' option on the left side menu _(1)_. 
-On the **Community** page list of Communities is displayed with a short description for every Community _(5)_. Main info is displayed for Communities: number of subscribed Users, number of Question/Answers/Tags, community age _(6)_. 
-Community with single-mode option highlighted with a blue border and link to the community is displayed under Community description _(5.1)_. By clicking Community title or link, User is redirecting to the separate domain for this Community.
+On the **Community** page list of Communities is displayed with a short description for every Community _(4)_. Main info is displayed for Communities: number of subscribed Users, number of Question/Answers/Tags, community age _(6)_. If the Community has its own website, it is displayed under the short description _(4.1)_.
+Community with single-mode option has a link label next to its name _(5)_. By clicking Community title or link label, User is redirecting to the separate domain for this Community.
 
 By clicking Questions link _(8)_ on the community description, User is redirecting to the page with all questions related to this Community.
 By clicking Tags link _(9)_ on the community description, User is redirecting to the page with all tags related to this Community.
 
 On the Communities page, User is able to Subscribe to the Community, by clicking Subscribe button _(10)_ on the right side near the interested Community. Dark blue checkmark is displayed on the right side near the Community _(7)_ if User is Subscribed to the Community. All Questions from the subscribed Community are displayed on My Feed page for the User. 
-If User subscribed to the Community, it is possible to Unsubscribe from the Community, by clicking dark blue checkmark button _(7)_. After that Questions from the Community are not displayed on My Feed page.
-On the Community page, the User is able to sort Communities in the list by Questions, Answers, Tags, Oldest/Newest communities and Subscribed Users _(4)_. Also, User can apply filter by language or sees all Communities in the list _(3)_.
+If User subscribed to the Community, it is possible to Unsubscribe from the Community, by clicking dark blue checkmark button _(7)_. After that, Questions from the Community are not displayed on My Feed page.
+On the Community page, the User is able to sort Communities in the list by Questions, Answers, Tags, Oldest/Latest communities and Subscribed Users _(3)_.
 
 ### Create Community
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/NewCommunity.png)
