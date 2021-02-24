@@ -40,22 +40,23 @@ To Sign Up with the wallet, User has to install Scatter/Sqlr application on the 
 
 ###  Sign In 
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/LogIn_1.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/SignIn_1(1).png)
 To log in to the system, User clicks the 'Sign In' button on the header. On the 'Log in' modal window User has two options to Sign In:
 - Login using email _(18)_
 - Login using wallet _(19)_
+If User doesn`t have an account yet, it is possible to Sign Up from the Log In modal _(20)_.
 
 ####  Sign In with Email
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/LogInWithEmail_1.png)
-To log in with email, User enters a valid email _(20)_, that was used during the registration, and valid Password _(21)_. User is able to check 'Stay signed in' option _(22_). After clicking Continue button, User is successfully logged in and redirected to the My Feed page. User's info is displayed on the header instead of Log In and Sign Up buttons.
+![](https://s3.amazonaws.com/images.peeranha.io/doc/SignIn_Email(1).png)
+To log in with email, User enters a valid email _(21)_, that was used during the registration, and valid Password _(22)_. User is able to check 'Stay signed in' option _(23)_. After clicking Continue button, User is successfully logged in and redirected to the My Feed page. User's info is displayed on the header instead of Log In and Sign Up buttons.
 
-If User doesn't remember password, Forgot password option is on the Log in form _(23)_. On Log in form User still can use wallet to log in _(24)_.
+If User doesn't remember password, Forgot password option is on the Log in form _(24)_.
 
 #### Sign In with Wallet
-To log in with Scatter/Sqrl, User clicks wallet button on the Log In form _(19,24)_ and confirm login with selected Telos account on the Scatter/Sqrl window. After that, User is logged to the system and redirected to the My feed page.  User's info is displayed on the header instead of Log In and Sign Up buttons.
+To log in with Scatter/Sqrl/Wombat/KeyCat, User clicks the proper wallet button on the Log In form _(19)_ and confirm login with selected Telos account on the Scatter/Sqrl/KeyCat window. If the Wombat extension is on and Signed In, there is no need in confirmation. After that, User is logged to the system and redirected to the My feed page.  User's info is displayed on the header instead of Log In and Sign Up buttons.
 
-When User is trying to Log in with Telos account added to Scatter/Sqrl, but not registered on Peeranha, system is redirecting User to Sing Up with Scatter/Sqrl page.
+When User is trying to Log in with Telos account added to wallet, but not registered on Peeranha, system is redirecting User to Sing Up with wallet page.
 
 ### Forgot Password
 
