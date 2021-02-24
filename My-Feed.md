@@ -1,7 +1,7 @@
-![](https://s3.amazonaws.com/images.peeranha.io/doc/MyFeed_NoFeed.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/MyFeed_NoFeed(1).png)
 
 My Feed page is displayed only for logged Users. To navigate to My Feed page, click 'My feed' option on the left side menu _(1)_.
-If User isn't subscribed to any Community, 'You don't have any feed to read' label is displayed _(2)_ and Top Communities are displayed to subscribe _(3)_. 
+If User isn't subscribed to any Community, 'You don't have any feed to read' label is displayed _(2)_ and 9 Top Communities are displayed to subscribe _(3)_. If there are more than 9 communities, User can navigate to the Communities page and review all of them by clicking on 'All communities' button _(3.1)_.
 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/MyFeed.png)
 If User subscribed to some Communities, Questions related to those Communities are displayed on My Feed page. User can filter Questions by Community or see All communities Questions._(4)_
