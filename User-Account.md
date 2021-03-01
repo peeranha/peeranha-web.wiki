@@ -1,7 +1,7 @@
-![](https://s3.amazonaws.com/images.peeranha.io/doc/HeaderProfile_1.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/HeaderProfile(1).png)
 The User's Profile info is displayed on the top right corner of the page on the application header. 
-User's photo/general avatar, Display Name and Reputation are displayed on the header _(1)_.
-After clicking on the drop-down arrow, next options are displayed: Profile, Questions, Answers, Settings and Log out. In case if User is registered using Scatter 'Settings' option is not displayed _(2)_.
+User's photo/general avatar, Display Name, Reputation, and achievements are displayed on the header _(1)_.
+After clicking on the drop-down arrow, next options are displayed: Profile, My communities, Questions, Answers, Settings, Notifications, Achievements, Moderation (for the Users with the moderator rights), and Log out _(2)_.
 
 ### Profile
 
