@@ -28,7 +28,7 @@ If User doesn't have previously added Communities, Top Communities to join are d
 If User previously joined some Communities, a list of subscribed Communities is displayed and a number of User's Communities is displayed near the Community title _(10)_. 
 Communities are displayed as a plate with Community Name and Logo. To join more Communities User needs to click Subscribe to more link at the end of the Communities list _(11)_. By clicking on the community plate, User is redirected to the Community page.
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/ProfileActivity.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/ProfileActivity(1).png)
 Under the Community section, a recent User's Activity is displayed _(12)_. 
 The question mark near the activity means that User asked a question _(13)_.
 Comment icon with "A" inside means that User answered the question _(14)_.
