@@ -5,10 +5,12 @@ After clicking on the drop-down arrow, next options are displayed: Profile, My c
 
 ### Profile
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/ProfileMain.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/Profile(2).png)
 
-To navigate to the User Profile page, select a Profile option from the Profile Info drop-down list _(3)_.
-On the Profile page User's main info is displayed: Display Name, Profile image, Reputation rate, number of Questions/Answers, Telos account number and joined Date _(4)_. User can upload new profile image (file should not exceed 2MB)_(5)_. Also, User can add/edit _(6)_ additional information _(5)_: 
+To navigate to the User Profile page, select a Profile option from the Profile Info drop-down list _(3)_ or Profile page navigation _(3.1)_.
+On the Profile page User's main info is displayed: Display Name, Profile image, Reputation rate, number of Questions/Answers/Achievements, Telos account name and joined Date _(4)_. User can upload new profile image (file should not exceed 2MB)_(5)_. Also, User can add/edit _(6)_ additional information _(5.1)_: 
+
+![](https://s3.amazonaws.com/images.peeranha.io/doc/EditProfile(1).png)
 
 * Display name [3-20 characters]
 * Company [3-20 characters] - Optional
@@ -16,13 +18,13 @@ On the Profile page User's main info is displayed: Display Name, Profile image, 
 * Location [3-20 characters] - Optional
 * About me [20-1000 characters] - Optional
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/EditProfile.png)
-After Editing Profile _(6)_, 1 point of Reputation is charged.
+User can format the About me information using the formatting tools at the field and preview it below.
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/Profile_TopCommunities.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/Profile_TopCommunities(1).png)
+To navigate to the Communities section of Users Profile, select My communities option from the Profile Info drop-down list _(3)_ or Profile page navigation.
 If User doesn't have previously added Communities, Top Communities to join are displayed _(7)_. Every Community is displayed as a plate with Community Name, Logo, number of Users and Question _(8)_. Communities are sorted by the number of questions. User is able to join the Community by clicking on the Subscribe button on the Community plate _(9)_. Also, if there are more than 9 Communities, User is able to review all Communities by clicking 'All Communities' link at the end of the Top Communities list. By clicking on the community plate User is redirected to the Community page.
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/Profile_SubscribedCommunities.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/Profile_SubscribedCommunities(1).png)
 If User previously joined some Communities, a list of subscribed Communities is displayed and a number of User's Communities is displayed near the Community title _(10)_. 
 Communities are displayed as a plate with Community Name and Logo. To join more Communities User needs to click Subscribe to more link at the end of the Communities list _(11)_. By clicking on the community plate, User is redirected to the Community page.
 
