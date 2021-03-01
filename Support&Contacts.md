@@ -1,6 +1,6 @@
-![](https://s3.amazonaws.com/images.peeranha.io/doc/ContactsAndSupport.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/ContactsAndSupport(1).png)
 
-Users can find Peeranha on Twitter, Github, Linkedin, Medium _(1)_.
+Users can find Peeranha on Twitter, Github, Linkedin, Medium, Telegram _(1)_.
 In case of any questions, Users mail to hello@peeranha.io _(2)_ or submit the Support form _(3)_.
 
 On Support form, User specifies 
