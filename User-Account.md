@@ -44,7 +44,7 @@ After selecting My communities from the Profile Info drop-down list, User is red
 ### Questions
 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/User_Questions.png)
-To navigate to the User Questions page, select a Questions option from the Profile Info drop-down list, or click Questions tab from the profile page.
+To navigate to the User Questions page, select a Questions option from the Profile Info drop-down list, or click Questions tab from the profile page navigation.
 The number of asked questions is displayed near the page title _(19)_. Questions are displayed as a list, ordered by newest date.
 Under the question title, date when the question was asked and community must be displayed _(20)_.
 On the left side near the question title, number of votes is displayed _(21)_. If the correct answer was selected, green checkmark is displayed under the number of votes _(22)_.
@@ -54,7 +54,7 @@ By clicking on the Question title User is redirected to the question page.
 ### Answers
 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/User_Answers.png)
-To navigate to the User Answers page, select a Answers option from the Profile Info drop-down list, or click Answers tab from the profile page.
+To navigate to the User Answers page, select a Answers option from the Profile Info drop-down list, or click Answers tab from the profile page navigation.
 The number of answers is displayed near the page title _(24)_. Answers are displayed as a list, ordered by newest date.
 Under the question title, for what answer was given, date when the answer was given and the community are displayed _(25)_.
 On the left side near the question title, for what answer was given, the number of votes is displayed _(26)_. If the correct answer was selected, a green checkmark is displayed under the number of votes _(27)_. If User gave the best answer, the crown icon is displayed.
@@ -64,10 +64,8 @@ On the left side near the question title, for what answer was given, the number 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/Profile_Settings.png)
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/Profile_Settings_CopyHide.png)
 
-_Note: The Settings tab isn't available for the User's who are using Scatter._
-
-To navigate to the User Settings page, select a Settings option from the Profile Info drop-down list, or click Settings tab from the profile page.
-On the Settings page, User can check **Authorization Data**. User's Email address is displayed _(28)_. Password, Active Key and Owner Key are hidden _(29)_. 
+To navigate to the User Settings page, select a Settings option from the Profile Info drop-down list, or click Settings tab from the profile page navigation.
+On the Settings page, User logged in by email can check **Authorization Data**. User's Email address is displayed _(28)_. Password, Active Key and Owner Key are hidden _(29)_. 
 
 _IMPORTANT: Owner key is displayed only for Users who didn't have Telos account, and used 'I don't have Telos account' option for registering._
 
@@ -84,4 +82,5 @@ On 'Are you leaving?' pop-up, User enters verification code from email _(40)_, P
 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/Settings_ReferralProgram.png)
 On Settings tab, **Referral Program** section is displayed for all Users. Referral link _(44)_ and Referral code are displayed. User is able to copy _(46)_ link or code. 
- 
+
+On Settings tab, **Tip** section is displayed for all Users _(47)_. User is able to set up the accounts to get PEER, TLOS, or SQRL tokens. PEER and TLOS fields are mandatory. 
