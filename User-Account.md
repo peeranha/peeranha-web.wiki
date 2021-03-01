@@ -21,7 +21,7 @@ On the Profile page User's main info is displayed: Display Name, Profile image, 
 User can format the About me information using the formatting tools at the field and preview it below.
 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/Profile_TopCommunities(1).png)
-To navigate to the Communities section of Users Profile, select My communities option from the Profile Info drop-down list _(3)_ or Profile page navigation.
+To navigate to the Communities section of Users Profile, select My communities option from the Profile Info drop-down list _(3)_ or Profile page navigation _(3.1)_.
 If User doesn't have previously added Communities, Top Communities to join are displayed _(7)_. Every Community is displayed as a plate with Community Name, Logo, number of Users and Question _(8)_. Communities are sorted by the number of questions. User is able to join the Community by clicking on the Subscribe button on the Community plate _(9)_. Also, if there are more than 9 Communities, User is able to review all Communities by clicking 'All Communities' link at the end of the Top Communities list. By clicking on the community plate User is redirected to the Community page.
 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/Profile_SubscribedCommunities(1).png)
