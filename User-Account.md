@@ -81,6 +81,6 @@ User is able to remove account from Peeranha. By clicking Delete button _(39)_, 
 On 'Are you leaving?' pop-up, User enters verification code from email _(40)_, Password _(41)_, checks both checkboxes _(42)_ and clicks Submit button _(43)_. After that User is redirected to Questions page and is not logged to the system. User will not be able to log in to the Peeranha. But all Users Questions/Answers are kept.
 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/SettingsSections.png)
-On Settings tab, **Referral Program** section is displayed for all Users. Referral link _(44)_ and Referral code are displayed. User is able to copy _(46)_ link or code. 
+On Settings tab, **Referral Program** section is displayed for all Users. Referral link _(44)_ and Referral code _(45)_ are displayed. User is able to copy _(46)_ link or code. 
 
 On Settings tab, **Tip** section is displayed for all Users _(47)_. User is able to set up the accounts to get PEER, TLOS, or SQRL tokens as Tips from other users. PEER and TLOS fields are mandatory. 
