@@ -1,11 +1,11 @@
 Single Community Mode is an area of the website dedicated to question and answers for a specific community. 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/SCM_2.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/SCM(1).png)
 
-To navigate to a Community that has Single Mode User can either use Communities section of Peeranha (Community with Single Mode has a blue border and a link to their sub-domain) or manually proceed to it using specific sub-domain (e.g. https://telos.peeranha.io/). 
+To navigate to a Community that has Single Mode User can either use Communities section of Peeranha (Community with Single Mode has a link to its sub-domain near the Title) or manually proceed to it using specific sub-domain (e.g. https://faq.telos.net/). 
 
 
 What is the difference?
-Community has a brand logo, that identifies in which community User is _(1)_.
+Community has its own page style, a brand logo, and additional navigation above the main header _(1)_.
 
 Questions section contains questions that are related to the community with Single Mode. 
 
@@ -18,4 +18,6 @@ Users section contains only users that are subscribed to the community.
 
 Actions like asking/answering Question, voting/editing/deleting Questions/Answers/Comments, Suggesting tags, Updating profile, are synchronizing for single-mode community and Main Peeranha.
 
-To navigate to Main mode from single mode, User can use My feed (only for logged Users), All questions, All communities links on the top right side _(2)_. 
+Community can have Top questions marked with Star label by the Community moderator _(4)_. To display only Top questions, User can click on the Top/All button at the top of the questions list _(3)_.
+
+To navigate to Main mode from single mode, User can use "Powered by Peeranha" link under the side menu _(2)_. 
