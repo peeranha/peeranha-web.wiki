@@ -84,3 +84,22 @@ On 'Are you leaving?' pop-up, User enters verification code from email _(40)_, P
 On Settings tab, **Referral Program** section is displayed for all Users. Referral link _(44)_ and Referral code _(45)_ are displayed. User is able to copy _(46)_ link or code. 
 
 On Settings tab, **Tip** section is displayed for all Users _(47)_. User is able to set up the accounts to get PEER, TLOS, or SQRL tokens as Tips from other users. PEER and TLOS fields are mandatory. 
+
+###Notifications
+
+![](https://s3.amazonaws.com/images.peeranha.io/doc/Notifications.png)
+To navigate to the User Notifications page, select a Notifications option from the Profile Info drop-down list, or click Notifications tab from the profile page navigation. At the Notification Center _(48)_ all the User's notifications are displayed starting from the latest. Every notification has its Title, related question's title, and Date _(49)_. User can navigate to the related question by clicking on its title _(50)_.
+User gets notifications when somebody:
+* Answer their question
+* Upvote their question
+* Downvote their question
+* Upvote their answer
+* Downvote their answer
+* Mark their answer as the best
+* Comment their question
+* Comment their answer
+* Tip their question
+* Tip their answer
+
+![](https://s3.amazonaws.com/images.peeranha.io/doc/NotificationsModal.png)
+The New notifications are also displayed at the Notifications Modal _(52)_. To open it, click on the button with a ring label at the Header where the number of unread notifications is displayed _(51)_. At the Notifications modal User can view the new notifications, navigate to the related questions by clicking on their titles, navigate to User Notifications page by clicking on See all button _(53)_, or Mark all as Read _(54)_ and the Notification modal will get cleared.
