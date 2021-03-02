@@ -104,5 +104,7 @@ User gets notifications when somebody:
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/NotificationsModal.png)
 The New notifications are also displayed at the Notifications Modal _(52)_. To open it, click on the button with a ring label at the Header where the number of unread notifications is displayed _(51)_. At the Notifications modal User can view the new notifications, navigate to the related questions by clicking on their titles, navigate to User Notifications page by clicking on See all button _(53)_, or Mark all as Read _(54)_ and the Notification modal will get cleared.
 
+###Achievements
+
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/Achievements.png)
 To navigate to the User Achievements page, select an Achievements option from the Profile Info drop-down list, or click Achievements tab from the profile page navigation. All available Peeranha Achievements are displayed on the User Achievements page. Unlocked achievements are displayed with a colored label _(55)_. Locked achievements are displayed with a grey label _(56)_. Under the first locked achievement of the chapter, the progress bar is displayed, which shows the completion status of the achievement. If User hovers on it, the condition to complete the achievement is displayed _(57)_.
