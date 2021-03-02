@@ -54,8 +54,9 @@ The User is always able to change the stake value or Unstake tokens _(26)_ and t
 
 ### Send Tokens
 
-![](https://s3.amazonaws.com/images.peeranha.io/doc/SendTokens.png)
+![](https://s3.amazonaws.com/images.peeranha.io/doc/SendTokens(1).png)
+
 User is able to navigate to the Send tokens by selecting this option from Wallet drop-down on the header. Also, Send tokens link is displayed on the top right corner of the Wallet or Boost page _(8)_.
 
-To send tokens User logged with Scatter needs to enter Telos account _(9)_ to what to send tokens and Amount _(10)_. If User logged with email, to send tokens Password _(11)_ must be provided as well. By clicking Send tokens button _(12)_
+To send tokens User logged with wallet needs to enter Telos account _(27)_ to what to send tokens and Amount _(28)_. If User logged with email, to send tokens Password _(29)_ must be provided as well. By clicking Send tokens button _(30)_
 User is able to send tokens to Users registered on Peeranha or to Users who are not registered on Peeranha, but have Telos account.
