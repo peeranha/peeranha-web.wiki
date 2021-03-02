@@ -108,3 +108,6 @@ The New notifications are also displayed at the Notifications Modal _(52)_. To o
 
 ![](https://s3.amazonaws.com/images.peeranha.io/doc/Achievements.png)
 To navigate to the User Achievements page, select an Achievements option from the Profile Info drop-down list, or click Achievements tab from the profile page navigation. All available Peeranha Achievements are displayed on the User Achievements page. Unlocked achievements are displayed with a colored label _(55)_. Locked achievements are displayed with a grey label _(56)_. Under the first locked achievement of the chapter, the progress bar is displayed, which shows the completion status of the achievement. If User hovers on it, the condition to complete the achievement is displayed _(57)_.
+
+![](https://s3.amazonaws.com/images.peeranha.io/doc/UniqueAchievements.png)
+The locked Unique Achievements are displayed only if they are available _(57)_. If the number of users who unlocked the unique achievement exceeded the available number, this achievement will be displayed only for the Users who unlocked it when there were available slots. For others, it won`t be displayed even after the conditions are reached.
